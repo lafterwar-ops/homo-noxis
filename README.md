@@ -16,6 +16,8 @@ Read [AGENTS.md](AGENTS.md), then the [current canon map](<manuscript/Supporting
 
 ## Build
 
+The master resolves paths from `output/`. Keep `EB_Garamond/static/` beside the repository so XeLaTeX can load the four font files without substituting a different font.
+
 From the repository root in PowerShell:
 
 ```powershell

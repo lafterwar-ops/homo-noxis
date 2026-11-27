@@ -3,7 +3,7 @@
 \usepackage[paperwidth=6in,paperheight=9in,inner=0.70in,outer=0.70in,top=0.72in,bottom=0.76in,headheight=14pt,headsep=0.22in,footskip=0.34in]{geometry}
 \usepackage{fontspec}
 \setmainfont{EBGaramond-Regular.ttf}[
-  Path={C:/Francois/Writting/EB_Garamond/static/},
+  Path={../../EB_Garamond/static/},
   BoldFont={EBGaramond-Bold.ttf},
   ItalicFont={EBGaramond-Italic.ttf},
   BoldItalicFont={EBGaramond-BoldItalic.ttf},
@@ -159,42 +159,40 @@
 
 % =====================================================================
 % MANUSCRIPT ASSEMBLY. This file is the master (root) document.
-% \input paths are ABSOLUTE (C:/Francois/Writting/HomoNoxisGithub/...),
-% matching the absolute font paths above, so the build resolves from any
-% working directory (including a pasted scratch buffer). If the project
-% ever moves, update this base path AND the font Path= in the preamble.
+% Paths are relative to output/; run XeLaTeX there as documented in README.md.
+% The EB_Garamond folder sits beside the repository.
 % =====================================================================
 
 % ---- Front matter (the Outsider Copy apparatus) ----
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/00 Intro/chapter001-outsiderManuscript}   % Outsider Copy header + Paul's dedication
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/00 Intro/chapter002-declaration}           % the Mountain's Declaration
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/00 Intro/chapter003-thresholdException}    % Sixth cycle archive / assembled by Paul Morgan
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/00 Intro/chapter004-Book1}                 % manuscript title: The Veil of Light
+\input{../manuscript/00 Intro/chapter001-outsiderManuscript}   % Outsider Copy header + Paul's dedication
+\input{../manuscript/00 Intro/chapter002-declaration}           % the Mountain's Declaration
+\input{../manuscript/00 Intro/chapter003-thresholdException}    % Sixth cycle archive / assembled by Paul Morgan
+\input{../manuscript/00 Intro/chapter004-Book1}                 % manuscript title: The Veil of Light
 
 % ---- The account (24 chapters, final order) ----
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter1-Ascension}
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter2-Mirror}
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter3-Oasis}
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter4-Mountain}
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter5-Shadow}
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter6-Festival}
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter7-Chain}
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter8-Light}
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter9-Heaven}
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter10-Threshold}
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter11-Reggane}
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter12-Confession}
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter13-Infiltration}
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter14-Trial}
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter15-Knocks}
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter16-Horizon}
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter17-Mock}
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter18-Return}
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter19-Seal}
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter20-Beast}
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter21-Vigil}
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter22-Clock}
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter23-Ravar}
-\input{C:/Francois/Writting/HomoNoxisGithub/manuscript/chapters/chapter24-Whole}
+\input{../manuscript/chapters/chapter1-Ascension}
+\input{../manuscript/chapters/chapter2-Mirror}
+\input{../manuscript/chapters/chapter3-oasis}
+\input{../manuscript/chapters/chapter4-Mountain}
+\input{../manuscript/chapters/chapter5-Shadow}
+\input{../manuscript/chapters/chapter6-festival}
+\input{../manuscript/chapters/chapter7-Chain}
+\input{../manuscript/chapters/chapter8-Light}
+\input{../manuscript/chapters/chapter9-Heaven}
+\input{../manuscript/chapters/chapter10-Threshold}
+\input{../manuscript/chapters/chapter11-Reggane}
+\input{../manuscript/chapters/chapter12-Confession}
+\input{../manuscript/chapters/chapter13-Infiltration}
+\input{../manuscript/chapters/chapter14-Trial}
+\input{../manuscript/chapters/chapter15-Knocks}
+\input{../manuscript/chapters/chapter16-Horizon}
+\input{../manuscript/chapters/chapter17-Mock}
+\input{../manuscript/chapters/chapter18-Return}
+\input{../manuscript/chapters/chapter19-Seal}
+\input{../manuscript/chapters/chapter20-Beast}
+\input{../manuscript/chapters/chapter21-Vigil}
+\input{../manuscript/chapters/chapter22-Clock}
+\input{../manuscript/chapters/chapter23-Ravar}
+\input{../manuscript/chapters/chapter24-Whole}
 
 \end{document}
