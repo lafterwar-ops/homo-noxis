@@ -48,7 +48,7 @@ Paths below are repository-relative. Their earlier bodies are retained unchanged
 | `manuscript/Supporting document/06 — Workshop — Process & Feedback/THE MIDDEN — Recycle Bin of Discarded Ideas.md` | Workshop evidence only; suggestions require fresh author approval. |
 | `manuscript/Supporting document/08 — Core values/Character Core-Value Hierarchies — canon.md` | Earlier development reference; facts must be checked against current source and current canon before reuse. |
 | `NEW-ARTISTIC-DIRECTION.md` | Earlier development reference; facts must be checked against current source and current canon before reuse. |
-| `SUBTRACTION-DECOMMISSIONING-REPORT.md` | Earlier development reference; facts must be checked against current source and current canon before reuse. |
+| `SUBTRACTION-DECOMMISSIONING-REPORT.md` | Retired dismantling proposal, superseded by the author's 4 November 2026 decision to retain the operational deterrent; not an implementation source. |
 | `notes/book1-structure.md` | Earlier development reference; facts must be checked against current source and current canon before reuse. |
 | `notes/chapter11-reggane-editorial-state.md` | Includes superseded custody, operation or revelation states; use Current/Continuity-Ledgers. |
 
@@ -83,6 +83,8 @@ These files are preserved, not rewritten. Classification is a source-authority d
 
 ## Remaining decisions are not repair orders
 
-The counterfeit stroke/call/packet cadence is deliberately deferred by the author. Va-Sheva's punishment is certain under the 1 November 2026 author decision; who suffers it, its method and timing remain undisclosed. A definite assassination is not established. Ravar's damaged-field redesign and any cut to the Ra exchange require a separate artistic instruction. A fully reconciled absolute calendar for Kailan's training is not supplied by the retired thirty-year ledger.
+The 4 November 2026 completed questionnaire and implementation launch are active author directions, tracked in `editorial/questionnaire-2026-11-04/`. They supersede the older Sheva and Ravar restrictions: Sheva is unaware of her impending death, Kailan remains oblivious, and Ravar is open to editorial judgment. Whole now carries the coded farewell; the execution method/date and child's fate remain unstated. The launch does not require poem changes or certify the complete editorial pass. Consult the execution ledger.
+
+The counterfeit stroke/call/packet cadence is deliberately deferred by the author. A fully reconciled absolute calendar for Kailan's training is not supplied by the retired thirty-year ledger. The later 4 November clarifications retain two-fifths used / three-fifths remaining, five previous firings plus the present sixth, and the clock's captured spans with their implied historical dates. Do not revive dismantling tests, an exhausted engine or undated historical marks from superseded proposals.
 
 When a reference and the chapter disagree, identify the conflict and its source. Do not make the story obey an old worksheet, an attractive review suggestion or a stale “lock”.
