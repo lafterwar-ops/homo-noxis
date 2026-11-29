@@ -36,7 +36,7 @@ Every rule below turns on *which zone a sentence is in.* Get this right first, e
 
 `room` therefore means **verbatim exchange**, not “the only place where a person is speaking.” Prose outside `room` remains sourced speech: the current teller's shaped continuous testimony to the established listener. It is not free indirect discourse, impersonal scene narration, or an omniscient bridge.
 
-**The source test:** for every narrated assertion, ask: *How can this teller know this?* If the answer is not recoverable from perception, memory, teaching, later explicit learning, or a named record/source, the sentence is forbidden. Do not hide omniscience inside collective nouns (`the crowd knew`, `the Hall waited`), confident causal summaries, inferred motives stated as fact, or bodily detail occurring outside the teller's possible field of perception.
+**The source test:** for every narrated assertion, ask: *How can this teller know this?* If the answer is not recoverable from perception, memory, teaching, later explicit learning, or a named record/source, the sentence is forbidden. Do not hide omniscience inside collective nouns (`the crowd knew`, `the court waited`), confident causal summaries, inferred motives stated as fact, or bodily detail occurring outside the teller's possible field of perception.
 
 **Why the split exists:** characters are *allowed* to be aphoristic, antithetical, interpretive, prophetic, philosophical — that is *them*, and it's often the best writing in the book (Va-Raedin's maxims, Ka-Syphiron's jokes, the Covenant's cadence, Paul granting a point). The ban is on the **narrator doing it in his own voice.** Dialogue still requires a particular mind and purpose. Do not manufacture disagreement to produce a polished correction pair. Preserve exact legal and ritual formulas; other aphorisms must belong to the person and moment.
 
@@ -88,7 +88,7 @@ The literal word **"not" is permitted** in narration in its plain, non-antitheti
 
 Cool is not dead. These are craft, and they are explicitly **out of scope** of the bans:
 
-- **Abstraction made physical.** ✓ *"Light had made the Hall into a body and given one side of it fever."* This is the good writing. Keep it.
+- **Abstraction made physical.** ✓ *"Light had made the Hall of Ceremony into a body and given one side of it fever."* This is the good writing. Keep it.
 - **A whole thing compressed into one image.** ✓ *"It was the Mountain and its many floors, laid on a wall in points of light."* Keep.
 - **Concrete similes.** ✓ *"entered me like a mechanism engaging"; "worn smooth as a river stone."*
 - **Plain emotion beats.** ✓ *"That frightened me." "It was heartbreaking."* These report feeling, not a stated intellectual meaning. Keep.
@@ -140,6 +140,7 @@ Inside `\begin{room}…\end{room}` (an identified recorded exchange at Blackwood
 ## 7. LaTeX / file mechanics
 
 - One `.tex` per chapter, `\typesetchapter{Chapter N}{Title}` at the top.
+- **Place name.** Use **Hall of Ceremony** in narration and dialogue whenever naming that space. Do not shorten it to **the Hall**. Other halls, including the Hall of Cataclysm and the Hall of Prayers, are distinct.
 - Environments: `room`, `scripture`, `declaration`. Preserve their roles and boundaries; do not nest a room merely to mark a telephone aside. Explicit user-approved edits may change their content. Scripture and Ravar locks remain distinct from ordinary dialogue revision.
 - Paragraph breaks are `\par`; scene breaks are `\ornament`. Preserve both; never leave doubled blank lines.
 - **Edit source with apply_patch and exact context.** Read the current file first, preserve unrelated work, compile and inspect. Do not replace canonical source by editing extracted text or a generated PDF.
