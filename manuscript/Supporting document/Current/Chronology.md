@@ -12,7 +12,7 @@ The biographical recital in Infiltration (13) gives:
 | Sir Edward James Blackwood | Born 1894, Greenock. Scottish father of Sarah. |
 | Lady Beatrice Blackwood, née Beatrice Anne Calder | Born 1901, Liverpool; sole heir to Calder Navigation. Sarah's English mother. |
 | Étienne Lucien Delorme | Born 1923, Nancy; French Atomic Energy Commission physicist; died 1966. |
-| Roger Martinez | The present Roger, born in Oran in 1957; distinguish him from his father in Sarah's earlier story. |
+| Roger Michel Martinez | Born in Oran in 1939. Worked with Edward and stayed with Sarah; the same broker in the 1966 funeral, 1974 pump rendezvous and 2026 interviews. |
 | Paul Morgan's family | His brother John is named at the first topology/Poincaré occasion in Trial. His nephew is Daniel, not John. |
 
 Amastan is a selected Shield external-service identity. The historical holder who received Sarah in 1974 and the young man in Horizon/Return are distinct. Earlier father/grandfather succession claims are superseded by the 3 November 2026 author direction; no genealogical link is established between holders. The present holder and his wife were born outside among the Kel Ad and trained in Shield; their two children first enter the Mountain in Return.
@@ -23,12 +23,12 @@ The Auld Alliance belongs to Edward's Scottish/French business alignment; Sarah'
 
 - Reggane, 13 February 1960: Sarah attends the French test and retains the anomalous trace; Ka-Xhian observes the fire and is blinded.
 - Rubis, 1963: the later underground test contributes another retained sequence. Knowing this sequence does not yet tell Sarah that a Keeper's raising calls it.
-- Étienne dies in 1966. The Martinez work that reaches Amastan occupies seven years. Infiltration places Sarah's admission in 1974, fourteen years after Reggane.
+- Étienne dies in 1966. Roger preserves three of the French channels Sarah used through Étienne. His search for Amastan occupies seven years. Infiltration places Sarah's admission in 1974, fourteen years after Reggane. Chain places Roger in Blackwood's uranium business in Niger in the early eighties, in Chad in 1986 without an identified mineral contract, and later in Libyan oil business with French buyers.
 - Her first visit and compact are unilateral Shield business under cover of a drill. Do not backdate a five-office authorization.
 - The later race and White Six episode are the second road. The first Dakar-era danger is later than the 1974 admission; keep its local dates as written rather than rounding all contact into one visit.
 - The present operation includes Montel's history with Sarah in Libya (2011) and Mali (2013). Montel is fictional; the historical model is not the on-page character.
 - Horizon's long outside work precedes the current testimony. Earlier blueprints' 1998 interview frame and four years of current outside instruction are obsolete.
-- The Jamaican oil-for-alumina transaction in the eighties belongs to the continuing Blackwood company, not to Edward personally. His death and Sarah's inheritance belong to her earlier investigation; do not revive him for later business or Roger's adult career.
+- The Jamaican oil-for-alumina transaction in the eighties belongs to the continuing Blackwood company, not to Edward personally. His death and Sarah's inheritance belong to her earlier investigation; do not revive him for the later Blackwood business.
 
 ## Kailan's sequence and the 2026 frame
 
