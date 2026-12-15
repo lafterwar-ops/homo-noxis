@@ -1,0 +1,362 @@
+% Back matter of the Outsider Copy. Only the collection opens on a fresh recto.
+% Add a paper with \loosepaper{Title}{Source}, followed by its text.
+\typesetchapter{Appendices}{Loose Papers}
+\begingroup
+\raggedbottom
+\newcounter{looseleaf}
+\newcommand{\loosepaper}[2]{%
+  \par\needspace{6\baselineskip}%
+  \ifnum\value{looseleaf}>0 \addvspace{1.6\baselineskip}\fi
+  \stepcounter{looseleaf}%
+  \noindent{\small\scshape\color{rulegold}Appendix \Roman{looseleaf}}\enspace
+  {\large\scshape #1}\par\nobreak
+  \ifstrempty{#2}{}{\noindent{\small\itshape #2}\par\nobreak}%
+  \vspace{0.5\baselineskip}\ignorespaces
+}
+
+\newcommand{\strucknote}[1]{%
+  \tikz[baseline=(word.base)]{%
+    \node[inner sep=0pt,outer sep=0pt] (word) {#1};
+    \draw[ink,line width=0.45pt] ([yshift=-0.6pt]word.west) -- ([yshift=0.6pt]word.east);}}
+
+\loosepaper{My brother John}{Paul Morgan, notebook}
+
+\noindent\textit{22 March.}\enspace Once Daniel had explained the little blue catch I asked him to put his father back on.\par
+
+I described Sa-Tavan's embroidery and told John how the young man would look up every previous case of straying in his tables, what came of each, and which most nearly resembled the old woman's.\par
+
+``Whose courts are these, Paul?''\par
+
+``I am afraid I cannot tell you.''\par
+
+``Are you in trouble?''\par
+
+I said no. He asked me to find a red pencil.\par
+
+\begin{center}
+\begin{tikzpicture}[x=0.86cm,y=0.86cm,line width=0.55pt]
+  % The square's diagonals and the circle's diameter are all 2.5.
+  \def\justiceSquare{(0.30,1.55) -- (1.55,2.80) -- (2.80,1.55) -- (1.55,0.30) -- cycle}
+  \def\justiceCircle{(2.61924,1.55) circle (1.25)}
+  \draw[ink] (0,0) rectangle (4.16924,3.1);
+  \begin{scope}
+    \clip \justiceSquare;
+    \fill[red!56!ink] \justiceCircle;
+  \end{scope}
+  \draw[ink] \justiceSquare;
+  \draw[ink] \justiceCircle;
+\end{tikzpicture}
+\end{center}
+
+``Take Daniel's class. That's the rectangle. Put the children who wear glasses in the square and the boys in the circle. Say six children wear glasses and three of them are boys. What fraction of the boys wear glasses?''\par
+
+``Half,'' I said, to my shame.\par
+
+``How many boys are there in the class?''\par
+
+``You have not told me.''\par
+
+``No. And you didn't ask. There are ten.''\par
+
+``Three in ten, then.''\par
+
+``Right. Half is red over square. Three in ten is red over circle. That's Bayes' theorem, Paul. Write it down.''\par
+\[
+  \frac{\mbox{\color{red!56!ink}red}}{\mbox{circle}}
+  =
+  \frac{\mbox{\color{red!56!ink}red}}{\mbox{square}}
+  \times\frac{\mbox{square}}{\mbox{rectangle}}
+  \times\frac{\mbox{rectangle}}{\mbox{circle}}
+\]
+I can do it quite well while John is at the other end of the telephone.\par
+
+\medskip
+\noindent\textit{Good Friday.}\enspace John rang while they were bringing in the computers. Sarah let me take the call. Daniel was doing place cards for Easter Sunday. Did I want one? I said yes.\par
+
+I repeated Ka-Leth's sentence about the loop, down to the words ``however it is bent''.\par
+
+``Is the fly walking or flying?''\par
+
+``What fly?''\par
+
+``On the ceiling. He can walk all over the walls and floor as well. Trace any round trip he makes. You can pull it tight to a dot without coming off the plaster. Your man's quite right. Now let him fly.''\par
+
+``Does that make much difference?''\par
+
+``Give him a whole world to fly in, mind you. Finite, but with no edge. If every round trip he can fly pulls tight to a point, have I given him a sort of sphere, too?''\par
+
+``Have you?''\par
+
+``Yes. It took us the best part of a century to say yes.''\par
+
+\medskip
+\noindent\textit{In the Mountain. The third door.}\enspace One wolf, 999 sheep. The test marks nine wolves in ten and three sheep in a hundred. Of the marked animals, how many are wolves? I saw Ka-Leth put down $10/343$. Cover it up.\par
+
+\smallskip
+\noindent\strucknote{Nine in ten.}\enspace The glasses again.\par
+
+\noindent Take a hundred flocks. Expect 90 marked wolves and 2,997 marked sheep.\par
+
+\noindent \strucknote{90 in 2,997.}\enspace I have left the wolves out of the circle.\par
+
+\noindent 90 in 3,087. Ten in 343.\par
+
+\smallskip
+\noindent I should so like to ring John.\par
+
+% Keep the interview heading with its opening exchange.
+\Needspace{10\baselineskip}
+\loosepaper{A sitting}{Paul Morgan with Nera, painter. During the Vigil}
+
+\begin{room}
+(Paul): --- May I ask you about the daughter of Faith?
+
+(Nera): --- You will have to come round this side. I hear very little in that ear.
+
+(Paul): --- When you paint her, does a girl sit for you?
+
+(Nera): --- Oh, several. Did they take you past the petitioners? There are nine of mine along there. I had to wait for a girl with very long arms for the one where the mother is letting down the hem.
+
+(Paul): --- Why long arms?
+
+(Nera): --- The girl has grown since the dress was cut for her. I wanted the little bones of the wrists well out of the sleeves. Have you daughters?
+
+(Paul): --- No.
+
+(Nera): --- You can let a hem down. At the wrist you have to put on a band of something else and then you have to do the neck to match. In the picture the woman has a whole morning's work left to her and there is the bride with her hair already dressed.
+
+(Paul): --- Does the mother know what is going to happen?
+
+(Nera): --- She has six pins in her mouth, Paul. She is trying to get the girl to stand still.
+
+\centerline{[\,---\,]}
+
+(Paul): --- I went to look at her. You have put the band on one sleeve.
+
+(Nera): --- Yes.
+
+(Paul): --- The red is very fine. I could see the little loops along the edge of it.
+
+(Nera): --- My sister did those. She could do a whole length of braid without taking her hand off the wall. Is the red still good at the bottom, where they put their hands?
+
+(Paul): --- A little worn. There is a name scratched in it.
+
+(Nera): --- I know. I married him.
+
+(Paul): --- Did your sister make your wedding dress?
+
+(Nera): --- Yes. I think you would prefer the one she made me for the Night of the Beast.
+
+(Paul): --- I have been through the calendar twice.
+
+(Nera): --- Faith's calendar? Oh, Paul. It is strictly forbidden. Balance lends us the rooms and Light brings the red glass for the lamps. My sister worked a vine in red silk on white linen, from my ankle all the way up. Once the glass goes on, you lose the vine.
+
+(Paul): --- Surely you could follow it with a finger.
+
+(Nera): --- Yes, \textit{you} could.
+
+\centerline{[\,---\,]}
+
+(Nera): --- What a lovely colour you have gone.
+
+(Paul): --- I was thinking of the embroidery.
+
+(Nera): --- So was I.
+
+(Paul): --- And your husband?
+
+(Nera): --- He goes with somebody else, of course. I can go to bed with him any night of the year.
+
+(Paul): --- But Faith keeps such careful records of the births\ldots{}
+
+(Nera): --- I am fifty-six, Paul. Faith can sleep soundly.
+
+(Paul): --- How does one get invited?
+
+(Nera): --- One?
+
+(Paul): --- How do \textit{I} get invited?
+
+(Nera): --- Turn that thing off and ask me again.
+\end{room}
+
+\loosepaper{Sela's copy}{Sarah Blackwood to Urs, written on the plane}
+
+\noindent Dear Urs,\par
+
+You asked how those two were getting on. They are sitting across the aisle from me. Sela has her copy of the account on her knees. I asked her what all the little slips of paper were for.\par
+
+``Va-Sheva,'' she said.\par
+
+There must be thirty of them.\par
+
+Her first enquiry, however, was about Elizabeth Kolbert.\par
+
+``A woman who writes books,'' he told her.\par
+
+``I got that far. Which book of hers did they have?''\par
+
+``I have no idea. I wanted to see the sea.''\par
+
+Then she read him the bit about the archangels dancing on Va-Sheva's hair and asked him how long Va-Sheva had been calling him Kay.\par
+
+``Since we were children.''\par
+
+She turned a page or two and found herself.\par
+
+``Small and thin,'' she read.\par
+
+``You were fourteen.''\par
+
+``I remember how old I was, Kailan. I am looking at what you did with her hair.''\par
+
+He asked her to read him the rest of the sentence.\par
+
+``Her brown hair forever falling forward and being tucked behind one ear.''\par
+
+``Well?''\par
+
+``I had a pin. I used to take it out when I heard you coming.''\par
+
+She took it out to show him. You would be surprised how long it takes a man to put a pin back in a woman's hair.\par
+
+She was very pleased with Paul for pointing out that Kailan had given him Oren's height and Sela's face. When she got to Kailan's answer, ``Then perhaps this room is making me sentimental,'' she said, ``The \emph{room}!''\par
+
+I have been waiting for her to get to the bread.\par
+
+\medskip
+\noindent ``She had the smell of honey and flowers,'' she read. ``Ha! I had you even then.''\par
+
+``You had just given me the end of the loaf.''\par
+
+``I gave Oren the other end. What did he smell of?''\par
+
+\needspace{12\baselineskip}
+\medskip
+\noindent She has gone back to the beginning to find your game with Paul.\par
+
+``Will you teach me to play?'' she asked Kailan.\par
+
+``I never learnt.''\par
+
+``Then I shall ask Urs.''\par
+
+``Ask him to teach us both.''\par
+
+``No. I want to be the one you ask.''\par
+
+\medskip
+\noindent Sela has just asked me what I am writing. I told her I was giving you instructions.\par
+
+Teach her. On no account teach him.\par
+
+\hfill Sarah\par
+
+\loosepaper{Partial index of lost loose papers}{The papers listed on it were not in the box.}
+
+\noindent\begin{tabular}{@{}r@{\hspace{1em}}l@{}}
+48 & Names of the winds inside the Mountain \\
+49 & A bargain in lamp oil \\
+50 & The bread race. Grounds for disqualification \\
+51 & What a midwife carries in her left sleeve \\
+52 & Hen with six chicks. Underside of stool \\
+53 & Amastan. The year it rained twice \\
+54 & Petition to be allowed to marry again. Refused \\
+55 & What is said over a dead bee \\
+\end{tabular}\par
+
+\loosepaper{The Prayer for the Dead}{}
+
+\begingroup
+\itshape
+\setstretch{1.01}
+\raggedright
+\leftskip=1.15em
+\newcommand{\petition}[1]{\par\addvspace{0.70\baselineskip}%
+  \vbox{\noindent #1\par}}
+
+\petition{O God, we know the step of those we love.\\
+We know it on the stair among a hundred.\\
+We know by it if the day hath been long,\\
+and how it quickens at the turning for home.}
+
+\petition{A child hath heard a step and run to the door.\\
+Bear with us, O God.\\
+We also turned.}
+
+\petition{We have washed the body of our beloved.\\
+We have washed the hands, each finger separately,\\
+and the face, with a little water in the palm,\\
+taking care lest it run into the eyes.}
+
+\petition{Thou who didst lend us these hands to hold,\\
+take them gently from us.\\
+We have had them so long.}
+
+\petition{For him who went down to his labour and said,\\
+Let my children hear my step again,\\
+and for the children who heard other feet\\
+bringing him home,\\
+we pray Thee, O God.}
+
+\petition{For her who died in the giving of life,\\
+let the women who were with her tell her child\\
+what she said when first she heard him cry.\\
+If she was gone before he cried,\\
+let them tell him how she spoke to him\\
+when none of us could hear him.}
+
+\petition{For the child who lived an hour,\\
+let no man say unto his mother,\\
+Thou hast scarcely known him.\\
+There was a time when she alone knew him.}
+
+\petition{For the old man who called at the end for his mother,\\
+and for his mother,\\
+whom we had long ceased to remember,\\
+we pray Thee, O God.}
+
+\petition{For the one with whom I was at variance,\\
+who went out from me in anger,\\
+I had made ready what I would say at his return.\\
+I have them yet.}
+
+\petition{O God, let me say before Thee\\
+that part of them which was true.\\
+I did him wrong.}
+
+\petition{If I have taken bread from his mouth,\\
+show me where his children eat.\\
+If I have borne false witness against him,\\
+let me live till I have gone from door to door\\
+as far as the lie went.}
+
+\petition{If by my hand he died,\\
+let another speak of me before Thee.\\
+I am come to speak of him.}
+
+\petition{For the dead whom no hand gathered,\\
+for the face that lay against the stone,\\
+for the mouth that called till it could call no more,\\
+be Thou as near as we would have been\\
+had we heard.}
+
+\petition{While the house stands, let the house say their names.\\
+When the house is gone, let the neighbour say them.\\
+When both are gone, let the stranger passing by\\
+lay his hand upon the wall and say,\\
+Here was a house.}
+
+\petition{And where the wall is fallen,\\
+and there is no man to pass that way,\\
+go Thou.}
+
+\petition{Thou knowest where the door was.\\
+Thou knowest the little name of each,\\
+the name by which a mother calls her child\\
+when only those two are awake.}
+
+\petition{Go softly in, O God.\\
+They know Thy step.}
+\endgroup
+\endgroup
