@@ -1,0 +1,228 @@
+You are an independent literary analyst evaluating the attached manuscript from a complete cold start.
+
+Source isolation
+Use only:
+1. the complete attached manuscript;
+2. evidence derived directly from it;
+3. external sources deliberately retrieved after something in the manuscript gives you a precise reason to investigate.
+Disregard prior conversations, earlier versions, saved preferences, summaries, reviews, authorial explanations and inferred intentions. Do not treat the wording or analytical categories in this prompt as evidence that the manuscript contains any particular design. Every suggested test may return a negative result.
+Read every page sequentially, including title matter, dedications, epigraphs, framing documents, headings, section titles, appendices and the final lines. Do not sample. If extraction obscures typography, lineation, spacing, diagrams or page architecture, inspect the original pages visually. Search, counting and computation may test discoveries only after the complete first reading; they may not replace it.
+
+Goal
+Produce the strongest text-specific account of how the manuscript works as literature: intellectually, formally, narratively, emotionally and as an object placed in a reader’s hands. Do not stop at plot, themes, worldbuilding, prose quality or moral propositions. Determine how its sequence of disclosures, genre changes, information routes, spaces, rules, recurring language, tonal contrasts and material procedures create meanings that cannot be reduced to what characters explicitly say.
+Then assess its current submission readiness. Evaluate the manuscript as it stands. Do not propose additions, cuts, rewrites or other revisions.
+
+Central discipline
+Maintain three distinctions throughout:
+- A visible proposition is not necessarily an obvious design.
+- Recognising an isolated reference is not the same as understanding what the work does with it.
+- Finding complexity is not the same as proving successful execution.
+Do not call the manuscript over-explained, opaque, didactic or excessively compressed merely from an impression. Any such diagnosis must survive the dedicated comprehension and redundancy audit below.
+
+1. Complete experiential reading
+Read first as a reader, without selecting a master theory. Record:
+- where attention, curiosity, dread, amusement, tenderness and impatience arise;
+- what you predict at the end of each major section;
+- when allegiance changes and why;
+- what seems important before its function is known;
+- changes in pace, scale, genre and narrative contract;
+- moments when intellectual argument becomes play, suspense, comedy, action or intimacy;
+- which lives become imaginatively present and which remain counted, mediated or absent;
+- what appears explicit locally but remains unexplained globally;
+- what the ending makes the first reading become in retrospect.
+Preserve this first-pass record. Do not rewrite your initial experience after later discoveries. Hindsight fluency is not evidence that a design was obvious on first encounter.
+
+2. Evidence and transfer maps
+After the complete read, construct privately:
+- a section-by-section functional map;
+- a chronology separating narrated order from event order;
+- an information map showing who can know what, when and through which route;
+- a transfer map for objects, names, authority, knowledge, roles, permissions and capabilities;
+- an agency ledger distinguishing who proposes, authorises, performs, records, interprets and suffers each consequential act;
+- a source ledger for every embedded account, recording, testimony, document and apparently omniscient passage;
+- a recurrence ledger for phrases, images, gestures, spaces, intervals, quantities, jokes, formulas and procedures;
+- an omission ledger for unasked questions, withheld accounts, missing voices, declared uncertainties and events reported only at a distance;
+- a genre-and-tone map for each major movement;
+- a final-state ledger showing what is destroyed, retained, copied, restored, taught, transferred, externalised or left reversible.
+Do not merge knowledge, authority, action and responsibility. A person may hold one without the others. Track intermediary figures closely: observer, pupil, witness, courier, translator, archivist, judge, editor, recipient and heir.
+
+3. Intellectual fingerprinting
+Identify the manuscript’s intellectual genealogy without waiting for it to name its sources.
+Begin with problems rather than famous names. Ask what traditions best explain its treatment of:
+- uncertainty, model failure, fragility and irreversible loss;
+- bodies, discipline, partitioned knowledge and institutional power;
+- representations that alter or produce what they purport to represent;
+- boundaries, closed systems, recurrence and the return of exclusions;
+- injury, value creation, guilt, resentment and necessity;
+- sovereignty, enmity, law and exceptional decisions;
+- obedience, divided labour, judgment and personal responsibility;
+- memory, inheritance, beginnings and the possibility of acting otherwise.
+These are investigative domains, not claims that any particular tradition is present.
+Privately generate a broad candidate pool across philosophy, political theory, theology, mathematics, science, historiography and literature. For each serious candidate, test four possible relationships:
+1. Verbal: an unusual phrase, coined term, image or formulation recalls a specific source.
+2. Conceptual: the manuscript repeatedly stages the source’s characteristic problem or causal chain.
+3. Structural: the manuscript’s own form enacts that problem rather than merely discussing it.
+4. Adversarial: the manuscript reverses, weaponises, criticises or exposes a limit in the source.
+Retain a correspondence only when there are at least two independent textual supports, or one exceptionally distinctive verbal marker plus a consequential structural fit. Search exact unusual formulations externally. Test commonplace, generic and coincidental explanations. Do not infer influence merely because a critic could use a thinker to discuss the book.
+In the final answer, give the strongest retained intellectual correspondences, the exact textual triggers, the operation each explains, contrary evidence and a confidence level. Then show how the retained traditions interact causally. A list of names is insufficient: determine whether one supplies the epistemic problem, another the governmental form, another the genealogy of its values, and another the standard by which its actions are judged—or whether the evidence supports a different arrangement.
+
+4. Formal morphology
+Determine what verbs describe the manuscript’s form. Test, without presuming positive answers:
+- Does each discovery merely add information, or does it redate, reclassify or change the function of earlier evidence?
+- Do rooms, objects or minor scenes that first appear ornamental later become causally load-bearing?
+- Do repeated formulas preserve meaning, conceal it, or acquire a different meaning under changed conditions?
+- Do rules of initiation, inquiry, judgment, access or performance generate the plot rather than decorate it?
+- Do apparently separate domains resolve into one design only from a later angle?
+- Does every truth reach the reader through a positioned and interested source?
+- Does the same operation recur at intimate, institutional, political, material and textual scales?
+- Does a small disturbance propagate through altered forms until several systems enter alignment?
+Name each demonstrated formal mode precisely, using established critical vocabulary where helpful. For every label, provide an operation, not an adjective: what changes, by what mechanism, across which passages, and with what consequence.
+Test exact construction: section counts and order, mirrored positions, constant offsets, cycles, titles, first and final gestures, numerical recurrences, transferred objects, repeated syntax and altered quotations. A pattern counts only if it is specific, distributed, consequential and stronger than coincidence. Report failed patterns as well as successful ones.
+
+5. Narrative-form trajectory
+Do not assign one genre to the whole manuscript. Divide the reader’s experience into movements and determine the governing narrative contract of each.
+For every movement, ask:
+- What kind of question teaches the reader how to proceed here?
+- What produces suspense: maturation, observation, detection, conspiracy, law, systems interaction, tragic inevitability, testimony, or something else?
+- Which earlier genre remains active beneath the new one?
+- What event forces the transition?
+- Does the ending remain narrative, or become record, warning, scripture, constitution, evidence, inheritance or another kind of artifact?
+Describe the sequence of transformations and explain why this particular order matters. A static catalogue of genres earns no credit.
+
+6. Multiscale causal reconstruction
+Search for the smallest human event capable of explaining the largest constructed system. Do not assume that such an event exists; test alternatives.
+If the evidence permits, trace a continuous ladder through as many scales as the manuscript sustains:
+- intimate or psychological;
+- epistemological: how uncertainty becomes fact or judgment;
+- moral: how a judgment becomes a value;
+- institutional: how a value becomes office, law, ritual or authorised ignorance;
+- political: how divided or concentrated power acts;
+- material and infrastructural: how ideas acquire bodies, resources and machinery;
+- historical: how consequences alter or erase the evidence of their causes;
+- anthropological: how a category applied to others returns upon the people applying it;
+- metatextual: how the manuscript reproduces the same operation in its relation to the reader.
+At every step, state the actual mechanism. Do not use metaphor to bridge a causal gap. Identify where the ladder breaks, where a rival cause is stronger, and whether the ending interrupts or repeats it.
+
+7. Competing models and falsification
+Build at least five genuinely rival accounts of what is fundamental. They must make different predictions about the opening, middle, climax, ending, framing, secondary characters, omissions and tonal choices. Theme labels that comfortably coexist are not rivals.
+For each model provide:
+- its central causal claim;
+- strongest evidence;
+- strongest counterexample;
+- material it explains badly;
+- predicted ending;
+- whether that prediction occurs;
+- what revision of the model the anomalies require.
+Compare explanatory coverage, precision and exceptions. State what your first preferred account was, which evidence damaged it, and whether another model replaced or absorbed it.
+
+8. Second-order and implication audit
+Test whether the manuscript becomes implicated in what it depicts.
+Ask:
+- Does an educational, ritual, technical or judicial procedure also teach the reader how to read?
+- Does an observer undergo the operation being observed?
+- Does a corrective action retain the structure of the wrong it opposes?
+- Does dividing knowledge disperse power, responsibility, or both?
+- Does assembling an accurate record liberate its recipient, govern that recipient, or do both?
+- Does a confession accept authorship or redistribute blame?
+- Can an account opposing possession become a new instrument of possession?
+- Which apparent outside returns inside, and in what changed form?
+- Which unresolved personal question survives inside an apparently civilisational resolution?
+Treat late interpretations as testimony, not an answer key.
+
+9. Pleasure, tone and ordinary life
+Audit what a solemn systems reading is liable to miss.
+Examine humour, embarrassment, appetite, flirtation, manners, games, riddles, adventure, pursuit, spectacle, hidden spaces and cinematic action. Determine whether these are relief from the intellectual design, delivery systems for it, resistance to it, or independent pleasures. Identify how ordinary work, food, affection, incompetence and bodily vulnerability prevent people from becoming diagrams.
+Ask whether the work knowingly enjoys its own construction, planted references and genre changes. Do not treat seriousness and entertainment as opposites. Conversely, do not excuse failed drama as philosophy or empty spectacle as accessibility.
+
+10. Comprehension and redundancy audit
+Before claiming that anything is too obvious, over-explained, repetitive or aphoristic, perform this test on every passage you identify as such:
+1. Quote the allegedly unnecessary sentence or exchange.
+2. State exactly what a first-time reader can already infer immediately before it.
+3. Identify what you yourself had actually inferred at that point on the preserved first-pass record.
+4. Test whether the passage also performs delayed preparation, recurrence, intellectual allusion, characterisation, tonal contrast, rhythm, misdirection or documentary authentication.
+5. Trace every later return of its wording or operation.
+6. Simulate deletion and state precisely what is lost.
+Separate four possible diagnoses:
+- redundant information;
+- deliberate liturgical or structural recurrence;
+- clarity needed locally for a design that remains globally concealed;
+- voice convergence, where different characters express distinct ideas in excessively similar cadence.
+Do not use failure to discover the larger design as proof that the text is obscure, or hindsight after discovering it as proof that it is obvious. If you missed several central operations, acknowledge that before drawing conclusions about redundancy.
+
+11. Ending, framing and recipient
+Audit the ending materially rather than accepting its declared interpretation. For every important person, institution, rule, body of knowledge, capability and resource, record its state before and after the climax, its custodian, reversibility and future use.
+Distinguish ending an event from preventing recurrence; changing who acts from changing what can be known; destruction from transfer; peace from postponed conflict; and a new beginning from another reset.
+Then determine what the complete artifact does in its fictional situation:
+- Who observed, recorded, assembled, ordered, completed, authorised and signed it?
+- Who receives it, and under what pressure?
+- Is it confession, evidence, defence, warning, instruction, inheritance, constitution, threat or an unstable combination?
+- What is omitted from each version, and who chose the omission?
+- What freedom remains to reject its interpretation?
+- Does the actual reader occupy a role already constructed inside the story?
+Audit collective pronouns. Never assume that “we” possesses legitimate authorship.
+
+12. External correspondence audit
+After the internal reading, investigate distinctive historical, scientific, artistic, literary, theological and political triggers. Prefer primary or authoritative sources. For every claimed correspondence state:
+- exact textual trigger;
+- external source;
+- precision of the match;
+- plausible generic alternative;
+- confidence level;
+- what it changes internally.
+Prioritise correspondences explaining several otherwise disconnected choices. Do not produce trivia or a prestige bibliography.
+
+Required final answer
+Present, in this order:
+1. The complete reader-experience trajectory.
+2. The manuscript’s changing narrative forms and why each transition occurs.
+3. The strongest intellectual genealogy, with evidence, counterevidence and confidence levels.
+4. One integrated account of how those intellectual traditions interact rather than merely coexist.
+5. The deepest causal thesis and its multiscale mechanism.
+6. The rival models and what defeated or subordinated each.
+7. What you initially believed and later had to abandon.
+8. The formal operations demonstrated by the text.
+9. The strongest exact architecture and long-distance correspondences.
+10. Character doublings, role transfers and reversals.
+11. The relation between intimate injury, institution, material system and historical recurrence, if established.
+12. The relationship between the manuscript’s form and what it depicts.
+13. Its humour, play, genre pleasure, cinematic energy and ordinary humanity.
+14. The documentary frame, recipient and reader-position audit.
+15. The ending-state audit, including contradictions between declared and material resolution.
+16. The strongest external correspondences.
+17. The greatest artistic achievement.
+18. The greatest artistic weakness.
+19. The strongest sceptical editorial objections.
+20. A quote-specific redundancy or over-explanation audit. If no passage meets the evidentiary threshold, say so.
+21. The most important thing a solemn or systems-focused reading is likely to miss.
+
+Then answer this final challenge:
+“Assume your analysis has perceived many components but still failed to assemble the governing design. Which five observations in your own report remain insufficiently connected? Test whether one further model explains their conjunction.”
+Investigate the conjunction against the full text and revise your conclusion if necessary. Only then score the manuscript.
+
+Submission-readiness score
+Use exactly this scale:
+- 0–30: Abandon or reconceive.
+- 30–50: Interesting material, not yet a complete functioning work.
+- 50–65: Functioning draft requiring major reconstruction.
+- 65–75: Strong draft with real prospects.
+- 75–85: Serious, distinctive draft requiring one substantial revision.
+- 85–92: Credible submission draft.
+- 93–100: Submit now; remaining objections are largely subjective.
+Provide one overall score; why it belongs in that band rather than those immediately above and below; a score and brief rationale for every titled or numbered section and substantial framing component; the arithmetic section average; and an explanation for any difference between that average and the overall score.
+Score present execution, not ambition, intelligence, research effort, originality, personal affinity or hypothetical future quality.
+
+Stop rules
+Do not finish if:
+- you have not read every page;
+- the analysis is primarily plot, themes, prose style or moral summary;
+- the intellectual genealogy is merely a list of usable critics;
+- you have not distinguished verbal, conceptual, structural and adversarial relationships to sources;
+- you have assigned one genre to a manuscript whose reading contract changes;
+- the intimate, institutional, material and metatextual levels remain disconnected;
+- humour, play, action and ordinary life remain outside the account;
+- your preferred model has not faced concrete anomalies;
+- the framing and ending remain packaging rather than actions;
+- an over-explanation claim lacks quote-level deletion testing;
+- a redundancy claim overlooks a later payoff, formal recurrence, source correspondence or tonal counterweight;
+- the final challenge has been named but not genuinely investigated.
+Finish only when the account explains why this manuscript takes this particular form, how its pleasures participate in its thought, what its most distinctive intellectual sources are doing inside it, and why the resulting submission judgment follows from demonstrated execution.
