@@ -1,8 +1,14 @@
 # The 24 Gravures — a Ninth-Gate program for *Homo Noxius*
 
+## The drawings
+
+After the reset Paul Morgan asks Nera, the painter he interviewed during the Vigil, for one drawing per chapter. He can describe things she has never seen. She chooses what to show. The drawings reach Sela separately from Paul's box. The engraver works from Nera's originals. Credit on the preliminary leaf: *Engravings after drawings by Nera.*
+
+The commission and the first design below are settled. The remaining chapter subjects are proposals; check the current titles and text before developing each one.
+
 One engraving per chapter. Not illustration — *emblem.* The rule set:
 
-1. **One decisive subject per chapter.** No split screens, no composite of several images, no min-maxed cram. A single thing, on plain ground, in the austere line-engraving manner of the *Ninth Gate* woodcuts (black, high-contrast, etched; a small chapter numeral I–XXIV the only caption; no title, no explanation).
+1. **One decisive subject per chapter.** No split screens, no composite of several images, no min-maxed cram. A single thing, on plain ground, in the austere line-engraving manner of the *Ninth Gate* woodcuts (black, high-contrast, etched; no caption).
 2. **Reveal 5–10% of the chapter, maximum.** The emblem shows a sliver — an object, a relic, a gesture — and withholds the scene, the plot, the secret. A first reader meets a mystery; only the finished (or re-reading) reader hears it click.
 3. **Every gravure perpendicular to every other.** No motif is used twice. The big icons are deliberately *refused* — no pendulum, no token, no beam, no Mountain silhouette. Each chapter is an *excuse* to surprise the reader with one more, entirely different, face of the book.
 4. **Embargo holds.** Nothing here spoils Ravar, the palindrome, the six cycles, or the deep machine. The emblems gesture; they never confess.
@@ -13,7 +19,7 @@ Read in order, the twenty-four are a gallery of unrelated objects. Read *again*,
 
 ## The set
 
-**I · Ascension → THE EMPTY COWL.** A ceremonial cowl collapsed on the ground, still holding the shape of a head just drawn out of it. *Reveals:* an office is a shape people fill, not a person. *Withholds:* the death, the succession, the labyrinth beneath the rite. — *garment / void.*
+**I · Ascension → THE EMPTY COWL.** Two attendants’ hands enter from opposite sides. For an instant the great cowl is between Mereth and Elun. One hand lifts the front clear of Elun’s injured throat. Neither woman is visible. Show the weight of the old cloth, a strip of lighter lining, the small close stitches along its edge. Black where a face should be. A suggestion of a mountain and a cave may arise from the folds alone. The cloth never touches the floor. — *garment / void.*
 
 **II · Mirror → THE FACE-DOWN GLASS.** A hand-mirror lying face down, its back tarnished silver. *Reveals:* something here reflects — and is being kept turned away. *Withholds:* what it would show, and the whole doubled structure of the interview. — *mirror / glass.*
 
@@ -65,10 +71,14 @@ Read in order, the twenty-four are a gallery of unrelated objects. Read *again*,
 
 ## Style & production notes
 
-- **Manner:** single subject, centred, on empty ground; austere intaglio/woodcut linework; deep blacks, fine hatching; no colour. Think the *Nine Gates* plates: an object rendered with uncanny seriousness, captioned only with its numeral.
-- **Caption:** the chapter numeral (**I–XXIV**) and nothing else. No titles, no legends. The withholding is the point.
+- **Manner:** single subject, centred, on empty ground; austere intaglio/woodcut linework; deep blacks, fine hatching; no colour. Think the *Nine Gates* plates: an object rendered with uncanny seriousness.
+- **Caption:** none. The chapter heading suffices. No separate numeral, figure label, title or legend on the image.
 - **Signature device (optional, very Ninth-Gate):** hide one recurring mark in every plate — a tiny mirror-symmetric glyph tucked in the hatching — so that a reader who notices it, and lays the plates side by side, is being told *there is a key here* long before the text admits one. (It can quietly rhyme with Ravar's palindrome without ever naming it.)
 - **The through-line:** I·Ascension (empty cowl) and XXIV·Whole (closed box) bracket the set — an emptiness and a fullness, a shape drawn *out* and a truth carried *in*. XX (the drop) is the hinge the whole book turns on, disguised as the smallest plate in the gallery.
+
+## The separate enclosure
+
+Nera’s self-portrait is a private gift for Kailan, outside the sequence. No plate number. Two fine circles recall the rim of Ka-Noroth’s cup. Echo the pose in *Chain* and *Heaven*: one arm behind her head. Nera is the mature artist of *A sitting*, not the original model for the centuries-old cup. Paul’s dedication and Nera’s reply belong on the reverse. In the text edition Sela records the extra sheet in *The drawings*, just before the prayer. Leave the rest of the interview off the record.
 
 ## Open choices for you
 

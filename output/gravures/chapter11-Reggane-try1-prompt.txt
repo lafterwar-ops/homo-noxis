@@ -1,0 +1,7 @@
+Chapter 11, Reggane — Study 1: Gerboise Bleue
+Built-in image generation. Historical photograph adapted as a black-and-white gravure.
+Image 1: Atomic Archive, Gerboise Bleue, Reggane, 13 February 1960, photo 2. https://www.atomicarchive.com/media/photographs/testing/french/gerboise_bleue-2.html
+Image 2: chapter10-Threshold-try4.png (Nera, The coffin), linework reference.
+Image 3: chapter02-Mirror-try3.png (Nera, Light token), linework reference.
+
+Use case: style-transfer. For a historical novel, translate the first image, the black-and-white archival photograph of the Gerboise Bleue mushroom cloud at Reggane in 1960, into a traditional book engraving. Keep what the archive photographed exactly as it is: the big uneven dark crown, the small separate billows to the left, the narrow white seam beneath the crown and the broad column below. Preserve the photograph's perspective, relative light and shade and square proportions. No additions to the scene. The second and third images are other chapter illustrations by Nera and specify only the artistic medium and hand. Match their exquisite curved engraved lines, the density and changes of direction of the crosshatching, deep black ink and untouched white paper. Render light entirely by leaving paper bare. Taper the outer strokes into an unprinted white margin on all sides like the second image. The finished print should look hand cut, with individual fine strokes perfectly visible. No lettering or border.

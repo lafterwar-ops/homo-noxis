@@ -1,0 +1,11 @@
+Nera — Pendulum, profile view. Chapter 1, Ascension. Study 4.
+Built-in image generation. Edit of chapter01-Pendulum-profile-try3.png with chapter01-Pendulum-profile-try2.png as secondary reference. Transparent background.
+
+Use case: precise-object-edit. Create ONE intermediate version of Nera's hand-engraved Pendulum, viewed exactly edge on.
+Image 1 (wide black rim and barely emerging features) is the edit target. Image 2 (thin black rim, two half heads) is a reference for the individual facial features and carving only. The relief projects TOO LITTLE in Image 1 and TOO MUCH in Image 2. Find the midpoint. Make one single pendulum, not a comparison.
+
+Keep the strong black rim of image 1, same thickness, same black vertical engraving with fine glints. Bring both reliefs outward from the rim to about HALF the depth seen in image 2, about 2.7 times the depth in image 1. Imagine the rim is 12 cm thick and each relief sticks out at most 9 cm from its side. Across the object the target widths are 30% human relief : 40% black polished edge : 30% feline relief. Overall narrow silhouette about three times as tall as it is wide. Keep the carvings tall, occupying nearly all the disk's height on both sides, tapering to the rim at the ends.
+
+Reveal just enough to see distinctive features, the front strip of each profile rather than a whole half face. At left, God's severe brow, a trace of the eyelid in its shadow, beautifully modelled aquiline nose, closed stern lips and a strong chin. At right, the Beast's furrowed brow, ridge of its nose, wrinkled snarling great cat muzzle and a clearly visible curved fang and lower lip. Eyes largely hidden, cheeks and ears completely hidden behind the rim. Give these distinct sculpted contours the intricate stippling and burin crosshatching of Image 2. No complete eyes or side planes of a head. These are two bas-reliefs on the opposite broad faces of the same heavy vertical disk.
+
+Keep all else: perfectly edge-on, no tilt or rotation, fine central attachment and single dark suspension wire extending straight up to top edge. Centered full disk and framing of Image 1, square, isolated on genuine transparent alpha, opaque white highlights within the black and white ink engraving. No background, no shadow, no text, no border, no additional objects.
