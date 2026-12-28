@@ -50,6 +50,15 @@ For E02 the distinction is historical; the line of descent is fictional. See [Re
 - **The gallery.** [Oasis](../manuscript/chapters/chapter3-Oasis.tex#L13): Basquiat is named; *Pez Dispenser* is the likely canvas, not an authenticated identification. [Mountain](../manuscript/chapters/chapter4-Mountain.tex#L156) and [Threshold](../manuscript/chapters/chapter10-Threshold.tex#L19): the veil invites Strazza; the fingers in the thigh invite Bernini. W56. Neither sculptor needs to be a character’s source.
 - **The guards.** “Who keeps the keepers of the warning?” (24) invites Juvenal. A reader’s correspondence, not proof of a direct quotation. B44.
 
+### Va-Sheva — two echoes noticed after writing · 28 December 2026
+
+| ID | Scene and search key | Reading and what to protect | First noted |
+|---|---|---|---|
+| E19 | [20 · Beast](../manuscript/chapters/chapter20-Beast.tex#L540) — “Both arms hung at her sides.” / “I wanted one of those hands to open.” | **[Shiva as Nataraja](https://www.metmuseum.org/art/collection/search/39328).** Destruction, preservation and creation in one figure. Shield’s Veil stands beside the dead man whose child she carries into the new world. The most intimate echo is the absent gesture: Shiva’s open right palm allays fear. She gives Kailan no sign. Keep the five interlocks in view too: a hand could still open there. The command is his. | Author discussion, 28 Dec. |
+| E20 | [20 · Beast](../manuscript/chapters/chapter20-Beast.tex#L603) — “No seventh count followed in the wards.” → [21 · Vigil](../manuscript/chapters/chapter21-Vigil.tex#L403) — “I require one turned glass.” | **[Hebrew *sheva*, seven; *shiva*, the week of mourning](https://nasck.org/2023/11/the-abcs-of-jewish-mourning/).** She gives Paul the account of the broken public count. How much time can she ask for herself? One glass. The palm she laid [over Jean-Charles’s heart](../manuscript/chapters/chapter20-Beast.tex#L490) now lies flat against iron. At [Paul’s condolences](../manuscript/chapters/chapter21-Vigil.tex#L27) she sits down again; in [Whole](../manuscript/chapters/chapter24-Whole.tex#L545) he joins her on the lowest step. Keep room for his other purpose there. | Author discussion, 28 Dec. |
+
+Two independent associations, not a shared etymology or a claim that Shield observes a mourning rite. Kailan / [Kailash, Shiva’s mountain](https://www.metmuseum.org/art/collection/search/38641), is a fainter resemblance of sound. Leave it there.
+
 ## Retired or never planted — don’t resurrect by accident
 
 - **Arthas Menethil**, *Whole*: deliberately cut by the author. The old “Who?” / “Never mind” is gone too. Old questionnaire notes predate that decision.
