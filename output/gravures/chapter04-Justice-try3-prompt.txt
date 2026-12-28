@@ -1,0 +1,5 @@
+Nera - Justice
+Chapter 4, Mountain. Study 3. Built-in image generation.
+Edit target: chapter04-Justice-try2.png
+
+Edit this exact engraving for a strictly BLACK AND WHITE single-ink printing. Change only the red ink in the intersection. Use dense carbon black crosshatching there with clear little slivers of untouched white paper between the engraved strokes. Both the straight diagonal lines of the square and the concentric arcs of the circle cross in this dark common area. Let it read as the darkest field of the print, but keep the hatching visible. No flat grey fill. No colour whatsoever, no tint, no red, no sepia. Preserve the geometry, relative sizes, placement, hand-cut black lines, line weights, white paper, single full rectangular outline, landscape format, margins and framing just as in the supplied print. No text or other additions.

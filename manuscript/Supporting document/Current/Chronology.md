@@ -40,7 +40,7 @@ Instruction occurs between interviews with a separate tutor. Egypt/computer play
 
 ### The observed leak and the desert deployment
 
-Clarified 17 September 2026. The continuing Blackwood room in Mock is late afternoon on Friday, 3 April 2026. Paul observed Roger Martinez's instruction-camera memory handoff to General Géraud Montel on Monday, 30 March: three days before Threshold's 2 April session, four before Reggane's 3 April testimony. These are the same observed delivery. The former duplicate "four days ago" in Threshold was corrected; no second delivery is created.
+Clarified 17 September 2026. The continuing Blackwood room in Mock is late afternoon on Friday, 3 April 2026. Paul observed Roger Martinez's instruction-camera memory handoff to General Gérard Montel on Monday, 30 March: three days before Threshold's 2 April session, four before Reggane's 3 April testimony. These are the same observed delivery. The former duplicate "four days ago" in Threshold was corrected; no second delivery is created.
 
 Kailan had already reached Blackwood and rested before the first interview on 17 March. His exact Mountain departure date is not stated. Do not invent one from Paul's earlier belief about whether his people existed.
 

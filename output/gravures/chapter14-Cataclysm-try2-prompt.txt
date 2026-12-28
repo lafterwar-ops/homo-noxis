@@ -1,0 +1,9 @@
+Nera - Cataclysm
+Chapter 14, Trial. Study 2. Built-in image generation.
+Edit target: chapter14-Cataclysm-try1.png. Built from the original Cataclysm Myth and Nera's Genesis.
+
+Use case: precise-object-edit. Make a very local correction to the chain links and two hands in this existing square black and white engraving. Keep the entire beautiful engraving intact including the complete thin border and corners, top panorama, all faces, five arches, sea and fire, sword, light, staff, giant cat, fists, and all other details. The picture has ONE compositional error: the first keeper holds zero chains, the second holds two, and some extraneous links terminate in rock. Correct it to five men and women each holding one separate chain. Count from left to right:
+1) In the FAR LEFT arch close the old bearded water master's extended, empty hand around a chain. The existing long chain attached to the cat's leftmost wrist must extend up into that man's grip, crossing the water. He holds it firmly.
+2) In the SECOND arch the hooded man must hold only ONE chain. Retain the chain in his hand nearest the water master that runs to the upper arm of the cat. Delete the OTHER chain that descends from his other hand to the cat's ear on the left of the page. Rest that freed hand on his belt instead. Remove also the tiny extra loose links by the opposite ear. There should be clear dark rock above both ears.
+3), 4), 5) Keep the sword bearer, light bearer and staff bearer and their three chains untouched.
+End result: exactly FIVE separate runs of chain crossing the horizontal rule, one per arch, one from each figure, from left wrist, upper arm, centre of the head, other upper arm and right wrist. No other chain anywhere or dangling links. Retain the existing white highlights, the hatched strokes, proportions, scale, exact framing. No text, no numbering, no colour.

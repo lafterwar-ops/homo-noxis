@@ -1,0 +1,97 @@
+HOMO NOXIUS — WHO NEEDED THAT SENTENCE?
+A whole-book editorial pass on the difference between telling a story and arranging for it to work
+
+THE COMMISSION
+
+Read the whole of Homo Noxius: The Veil of Light. Find the moments when the person telling the story briefly sounds like the novelist trying to make it work.
+
+We have spent many revisions deciding who knows what, who can prove what, why each person acts, and how to earn a discovery a hundred pages later. Sometimes we have left the answer to an editorial objection in the book, disguised as an observation. Sometimes we have made a character perform the answer.
+
+The story decisions stand. Recover the experience of being there.
+
+The question our existing voice guide asks is essential: “How could this person know that?”
+Add a second, independent question: “Of all the things this person could truthfully say, why would they tell this particular listener this particular thing here?”
+
+A sentence can pass the first test perfectly and fail the second.
+
+CALIBRATION — READ THE WHOLE SCENE IN HORIZON
+
+“Va-Sheva had taken Jean-Charles a few paces away, but I could still see her from the back seat in the little mirror on the door. I heard the engine and Va-Elise moving things beside me; their words did not reach the vehicle.”
+
+Kailan has just asked a woman to choose him. She has run past him and jumped into another man's arms. He has gone back for the wraps she dropped. Now he is still watching her in a mirror.
+
+The novelist needs the reader to see her put the man's hand against her belly. Kailan must see it too, miss what it means and hear nothing that settles it before Paul asks him about it. Look at how diligently the second sentence fulfils the brief. We get an engine, an unspecified activity for Elise and a report on how far the couple's voices travelled. For a moment the person with the strongest reason in the world to be looking at that woman has become the person checking the acoustics of the scene.
+
+First try the cut. Read this join:
+
+“Va-Sheva had taken Jean-Charles a few paces away, but I could still see her from the back seat in the little mirror on the door.
+
+“Va-Sheva caught his hand as he began to speak and brought it low against her belly.”
+
+You can hear the repeated name across the cut. Try “She caught his hand…” at the start of the second paragraph. Read on. “What has he said to her?” already gives us the missing words as something Kailan wants. Elise tells him to lift his arm. Her shoulder costs him the mirror. There is a difference between giving Elise things to move and giving her the belt to fasten.
+
+Do not replace the engine with a louder engine, rolled-up glass, a gust of wind, an invented attempt to read lips or a paragraph about jealousy. Test whether the scene has already done the work.
+
+A few lines later: “She turned once towards the vehicle, but we were moving by then and I could not see her face.” Protect that. His last chance to see how she looked back at him has gone. A rule against missed perceptions would destroy the very distinction this pass must learn.
+
+THE SEARCH
+
+Read the book in order, including the framing documents, all 24 chapters, the rooms and the loose papers. On the first reading do not consult the history of our revisions or the scores. Notice where your attention leaves the event and goes to the ingenuity, caution or convenience of the arrangement. Read through the next scene before deciding what is wrong. Once you have finished the book, trace dependencies in both directions.
+
+Look well beyond hearing and sight. In particular:
+
+• A movement, errand, delay, interruption or conveniently occupied pair of hands whose entire purpose is to clear the room, put a witness in position, postpone a question or prevent somebody from knowing something. Look at who has been made to do the work. Would that person still be doing it if the scene belonged to them?
+
+• A paragraph that furnishes an alibi for the plot. It accounts for an object, the time available, an alternative route, the authority to act or the absence of a better option just as an imaginary reviewer might object. Has anyone in this scene had cause to care yet?
+
+• A speaker who volunteers a qualification, asks a perfectly timed question, summarises a decision everyone present understands, or inventories the evidence for a future indictment. What are they trying to get from the person opposite them? An interview really can be an enquiry. Do not manufacture a quarrel to animate a legitimate question.
+
+• An emotional or moral result delivered on demand. A witness remembers the appropriate victim on cue; a decent gesture repairs our opinion of someone; an adversary supplies just enough resistance to certify a decision as difficult. Look for the exact instant a human being starts serving our preferred verdict.
+
+• Several defensible details which, read together, leave the machinery visible. A clue is planted, witnessed, safeguarded, recalled almost verbatim and explained. Which appearances change something? Which merely repeat the others as insurance? Sometimes the problem occupies the space between two chapters.
+
+These are leads, not categories to fill. Search for the habit even where the prose is exquisite. Do not infer how a passage was written or who wrote it. Judge the experience the page affords.
+
+THE COUNTERTEST
+
+Distinguish three positions: the person who lived the event, the one remembering it, and the listener who can interrupt. The same man at two dates can have two different reasons to attend to a fact. A detail that meant nothing then can matter desperately in the telling. Do not force retrospective testimony into real-time sensation.
+
+Give the existing passage its strongest defence. Paul may be establishing a chain of evidence. Sarah may be limiting what she admits. A Keeper's procedural formula may itself change who has power to speak. A frightened boy may really be counting doors. Sometimes all the listener needs is to know who is driving. Plain orientation is legitimate prose. So are pleasure, idleness, worship, a joke that goes nowhere and the memory of how a thing was made.
+
+Use these difficult cases to check your judgement:
+
+— Horizon and Vigil: Elise takes the telephone into the next room. Jean-Charles asks three questions. Much later, who heard which details and when matters to the case against him. Read both passages together. Protect the reader's ability to test the charge independently of his confession. If the preparation feels conspicuous, find the excess emphasis before sacrificing a fact. It may be in the later recital.
+
+— Vigil: “The rest I saw.” Is this redundant certification or is Kailan staking his name on a distinction the record needs? Decide from the surrounding testimony. A little later he asks Amastan to tell him again what happened to the rig. We already know what happened. Listen to what “again” tells us about Kailan.
+
+— Trial: “Out of earshot,” Ka-Elun told him. “I will know.” The scene genuinely requires Sa-Tavan to leave. That does not disqualify the line. Ask who else in the Mountain could make that threat.
+
+THE EDIT
+
+For each serious candidate, isolate the smallest unit that causes the problem. It may be half a sentence, an entire exchange or the order in which several true facts have been placed.
+
+1. Read the passage without it. Read the join, including the sentence before and the paragraph after. What would a reader actually infer now? Name a specific false inference if one matters. “The reader might wonder” is insufficient. Sometimes we want them to wonder.
+2. If the information is indispensable, look for the moment somebody uses it, pays for it, disputes it, or needs it in order to act. Can an existing detail there carry it? Can the teller say it once in plain language? Do not automatically move everything to its payoff; a mystery owes the reader fair evidence in advance.
+3. If an action feels contrived, test the arrangement, not just the sentence. A more elegant description of a contrivance leaves the contrivance in place. If the only honest cure changes an event, a motive or the timing of a revelation, flag it for François. Do not smuggle in a plot change.
+4. Hear the result in the voice of the actual speaker. Keep a rough, funny, unguarded original over a more accomplished sentence that could have been written for anyone. Never make every observation a symptom of the speaker's greatest wound.
+5. Check the change against the distant passage it protects and against the other proposed cuts. Two lines can each appear expendable because the other one exists. Read the affected sequence with both gone before recommending both.
+
+Do not solve this by replacing explanation with stage business. No stock glances, silences, tightening hands, caught breaths, sensory garnish or new interruptions. Do not promote the same explanation into dialogue. Do not write an improved ending to a paragraph that ought simply to end sooner.
+
+SCOPE AND DELIVERY
+
+This is one complete reading and editorial pass. It is not general polish, a drive to shorten the book or a campaign against particular words. There is no target number of changes. A chapter may yield none. Do not let the example make Horizon the centre of the exercise.
+
+Use the supplied manuscript alone if working from a reading copy. In the project, use the current master and its actual inputs, follow AGENTS.md, the canon index and THE VOICE, and distinguish the current work from retired drafts. Read protected material for context; leave Ravar, scripture, the Declaration, the Prayer for the Dead, locked formulas, illustrations and the reserved signal cadence untouched. Preserve the established tellers, first-name room labels, humour, planted allusions, chronology, physics, legal consequences and intentional differences between what a witness knows, what they admit and what a reader can infer. No omniscient bridges or stage directions inside a room.
+
+Default: submit recommendations for my arbitration. Do not change the manuscript.
+
+Give me the strongest cases first, numbered so I can approve them individually. For each, give the chapter and a reliable locator, the exact original, then the proposed passage as I would read it, including the join after a deletion. In one short paragraph identify the job the author was doing, why it intrudes here, and what still carries any necessary fact. If a case turns on two distant passages, show both. Do not make me reconstruct the edit from advice.
+
+Put the remaining worthwhile cases in the same file, grouped by chapter. Separate genuine plot dependencies that need my decision. End with a short account of the most tempting cuts you rejected and a compact coverage record. If you have not finished, say precisely where you stopped. Never pad the submission to prove that you read.
+
+If I explicitly authorise implementation, apply only the agreed scope to the then-current source, preserve my other edits, provide reversible per-file comparisons against the starting text, rebuild and check the affected pages. Do not treat the next pass as permission to revisit everything else.
+
+FINAL TEST
+
+Imagine that I have never told you where the story has to end. Would you still believe this person chose to tell it this way?

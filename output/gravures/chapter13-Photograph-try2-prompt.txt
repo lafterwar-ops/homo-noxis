@@ -1,0 +1,8 @@
+Nera - The Photograph
+Chapter 13, Infiltration. Study 2: Square Polaroid. Built-in image generation.
+Edit target: chapter13-Photograph-try1.png
+
+Use case: precise-object-edit. Chapter 13 plate for a novel. Image 1 is the edit target. Change ONLY the shape of this photograph to a square. Make both the illustrated print itself and the canvas square (1:1). This is the BACK of a square 1974 Polaroid instant photograph lying FACE DOWN. The edges of the actual print must all be equal in length, with just the same very slight tilt as the source, seen from nearly directly above. Add a generous amount of blank paper above and below the inscription to achieve the proportions; do not stretch the handwriting. Preserve the full silhouette with white margins all around, the gently worn corners and the little upper-right crease, thin layered edge, tight engraved shadow, and beautifully restrained black-and-white copperplate linework on pure white paper. Keep the same sloping cursive handwriting, small enough to fit on a single line for the two names. The only words on the reverse must stay exactly:
+Sarah Blackwood     Amastan
+1974
+Keep the year beneath and slightly right of centre, with its crossed 7, as in the source. No other text. No front image, no people, no illustrated scene, no extra labels, frames, objects, branding, or caption. The almost blank white reverse is what we see.
