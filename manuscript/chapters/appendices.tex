@@ -5,8 +5,7 @@
 \raggedbottom
 \newcounter{looseleaf}
 \newcommand{\loosepaper}[2]{%
-  \par\needspace{6\baselineskip}%
-  \ifnum\value{looseleaf}>0 \addvspace{1.6\baselineskip}\fi
+  \ifnum\value{looseleaf}>0 \clearpage\fi
   \stepcounter{looseleaf}%
   \noindent{\small\scshape\color{rulegold}Appendix \Roman{looseleaf}}\enspace
   {\large\scshape #1}\par\nobreak
@@ -107,8 +106,6 @@ I repeated Ka-Leth's sentence about the loop, down to the words ``however it is 
 \smallskip
 \noindent I should so like to ring John.\par
 
-% Keep the interview heading with its opening exchange.
-\Needspace{10\baselineskip}
 \loosepaper{A sitting}{Paul Morgan with Nera, painter. During the Vigil}
 
 \begin{room}
@@ -273,7 +270,6 @@ Teach her. On no account teach him.\par
 
 \hfill Sarah\par
 
-\Needspace{10\baselineskip}
 \loosepaper{The wedding}{Paul Morgan, a leaf from his notebook given to Sela at the south doors}
 
 \noindent Kailan married Sela yesterday evening.\par
@@ -319,7 +315,6 @@ I turned.\par
 55 & What is said over a dead bee \\
 \end{tabular}\par
 
-\Needspace{27\baselineskip}
 \loosepaper{Marseille}{From Sarah Blackwood's notes, in Kailan's hand}
 
 \noindent Children brought out of the lower streets. Where their families may find them.\par
@@ -349,7 +344,6 @@ Yanis Vidal          & \strucknote{Les Réformés}\enspace Saint-Charles \\
 \noindent I asked Sarah the name of the boy who took Inès and Yanis to the station. She had not heard it either.\par
 
 % The separate enclosure has no plate number. It came later than Paul's sealed box.
-\Needspace{\dimexpr18\baselineskip+0.80\linewidth\relax}
 \loosepaper{The drawings}{From Sela's register}
 
 \noindent Received from the Mountain the twenty-four drawings Paul Morgan asked Nera to make for the account. Sent to the engraver.\par
@@ -371,7 +365,6 @@ Yanis Vidal          & \strucknote{Les Réformés}\enspace Saint-Charles \\
 \noindent\textit{He did make several suggestions.}\hfill\textit{N.}\par
 \end{quote}
 
-\Needspace{18\baselineskip}
 \loosepaper{The Prayer for the Dead}{Tentative translation}
 
 \begingroup

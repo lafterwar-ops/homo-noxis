@@ -63,7 +63,7 @@ The antechamber and Hall of Cataclysm are distinct from the Hall of Ceremony. Te
 
 Ka-Elun supplies the Labyrinth lamp after Raedin leaves his own at the Hall of Prayers. Her curls and the chamber's altered visible geometry are effects Kailan witnesses under Faith's local lighting arrangement. The mechanism remains undisclosed; no literal relocation of walls or teleportation is established.
 
-At the antechamber the huge gate bears the same five-toothed cat-Beast face as the Pendulum. The Cataclysm gravure is on a wall perpendicular to that gate, across the void beside the bridge: Mountain above, Beast below, five chain-holders, flame and water. Gold appears at the pillar bases, with cities emerging from or covered by sand. Sarah's partial view does not consume Kailan's later description.
+At the antechamber the huge gate bears the same five-toothed cat-Beast face as the Pendulum. The Cataclysm gravure is on a wall perpendicular to that gate, across the void beside the bridge: Mountain above, Beast below, five chain-holders, flame and water. Gold appears at the pillar bases, with cities emerging from or covered by sand. Sarah's partial view does not consume Kailan's later description. The five seats are close together around the evidence table at the head of the bridge, just outside the vestibule's broad arch. The Gate is at the far end. Faith's seat is nearest the mouth of the Faith passage. The lamp fixed to Light's seat is distinct from the hand-lamp Ka-Raedin leaves upstairs.
 
 ## Clock and records
 
