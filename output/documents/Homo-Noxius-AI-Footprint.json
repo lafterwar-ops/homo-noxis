@@ -1,0 +1,675 @@
+{
+  "title": "Homo Noxius | The Veil of Light: AI footprint",
+  "cutoffUTC": "2026-12-28T19:42:03Z",
+  "originUTC": "2025-01-29T01:56:25.276Z",
+  "daysElapsed": 698,
+  "observedDays": 129,
+  "daySources": "Union of first three ChatGPT turn-start dates, Cowork result dates, and selected main Codex turn-start dates (UTC). Not a timesheet.",
+  "broadTotal": {
+    "read": 6018110198,
+    "fresh": 248484444,
+    "out": 38455612,
+    "input": 6266594642,
+    "total": 6305050254
+  },
+  "primaryOnly": {
+    "read": 5658399603,
+    "fresh": 224399493,
+    "out": 29881428,
+    "input": 5882799096,
+    "total": 5912680524
+  },
+  "tokenKey": "read: cache reads. fresh: other input including writes. out: total output. Do not add subsets or subtotals again. Units are provider tokens. Excludes ChatGPT.",
+  "claude": {
+    "primary": {
+      "read": 3182398624,
+      "fresh": 145328908,
+      "out": 21654892,
+      "writeSubset": 143853828,
+      "input": 3327727532,
+      "total": 3349382424
+    },
+    "rewrite-primary": {
+      "read": 193304702,
+      "fresh": 15848285,
+      "out": 3220359,
+      "writeSubset": 15202718,
+      "input": 209152987,
+      "total": 212373346
+    },
+    "claude-opus-4-8": {
+      "read": 3409963235,
+      "fresh": 161640489,
+      "out": 29775142,
+      "writeSubset": 159872356,
+      "costUSD": 4056.924393,
+      "input": 3571603724,
+      "total": 3601378866
+    },
+    "2026-07": {
+      "read": 2949097214,
+      "fresh": 135761228,
+      "out": 27033216,
+      "writeSubset": 133804459,
+      "costUSD": 3497.269786,
+      "results": 1253,
+      "errors": 37,
+      "msAPI": 406074935,
+      "steps": 9766,
+      "input": 3084858442,
+      "total": 3111891658
+    },
+    "rewrite": {
+      "read": 193304702,
+      "fresh": 15848285,
+      "out": 3220359,
+      "writeSubset": 15202718,
+      "costUSD": 332.416341,
+      "results": 100,
+      "errors": 20,
+      "msAPI": 48737094,
+      "steps": 2949,
+      "input": 209152987,
+      "total": 212373346
+    },
+    "all": {
+      "read": 3542109219,
+      "fresh": 169413859,
+      "out": 30229076,
+      "writeSubset": 167291564,
+      "costUSD": 4208.941541,
+      "results": 1493,
+      "errors": 38,
+      "msAPI": 454265154,
+      "steps": 11018,
+      "input": 3711523078,
+      "total": 3741752154
+    },
+    "chapter-primary": {
+      "read": 26408093,
+      "fresh": 3028168,
+      "out": 568970,
+      "writeSubset": 2762763,
+      "input": 29436261,
+      "total": 30005231
+    },
+    "chapter": {
+      "read": 26489486,
+      "fresh": 3028170,
+      "out": 570913,
+      "writeSubset": 2762763,
+      "costUSD": 56.472233,
+      "results": 44,
+      "errors": 0,
+      "msAPI": 8399732,
+      "steps": 525,
+      "input": 29517656,
+      "total": 30088569
+    },
+    "Work-primary": {
+      "read": 2962685829,
+      "fresh": 126452455,
+      "out": 17865563,
+      "writeSubset": 125888347,
+      "input": 3089138284,
+      "total": 3107003847
+    },
+    "Work": {
+      "read": 3322315031,
+      "fresh": 150537404,
+      "out": 26437804,
+      "writeSubset": 149326083,
+      "costUSD": 3820.052967,
+      "results": 1349,
+      "errors": 18,
+      "msAPI": 397128328,
+      "steps": 7544,
+      "input": 3472852435,
+      "total": 3499290239
+    },
+    "claude-haiku-4-5-20251001": {
+      "read": 0,
+      "fresh": 351401,
+      "out": 13074,
+      "writeSubset": 0,
+      "costUSD": 0.716771,
+      "input": 351401,
+      "total": 364475
+    },
+    "2026-08": {
+      "read": 593012005,
+      "fresh": 33652631,
+      "out": 3195860,
+      "writeSubset": 33487105,
+      "costUSD": 711.671754,
+      "results": 240,
+      "errors": 1,
+      "msAPI": 48190219,
+      "steps": 1252,
+      "input": 626664636,
+      "total": 629860496
+    },
+    "claude-opus-5": {
+      "read": 132145984,
+      "fresh": 7421969,
+      "out": 440860,
+      "writeSubset": 7419208,
+      "costUSD": 151.300377,
+      "input": 139567953,
+      "total": 140008813
+    }
+  },
+  "claudeDays": 44,
+  "codex": {
+    "gpt-5.6-sol": {
+      "read": 926519936,
+      "fresh": 35937740,
+      "out": 4842681,
+      "reasoningSubset": 1999997,
+      "events": 7238,
+      "input": 962457676,
+      "total": 967300357
+    },
+    "2026-08": {
+      "read": 847552000,
+      "fresh": 31981296,
+      "out": 4475561,
+      "reasoningSubset": 1818026,
+      "events": 6678,
+      "input": 879533296,
+      "total": 884008857
+    },
+    "main": {
+      "read": 2476000979,
+      "fresh": 79070585,
+      "out": 8226536,
+      "reasoningSubset": 3003758,
+      "events": 16697,
+      "input": 2555071564,
+      "total": 2563298100
+    },
+    "2026-09": {
+      "read": 411932800,
+      "fresh": 21218685,
+      "out": 1405356,
+      "reasoningSubset": 578919,
+      "events": 2694,
+      "input": 433151485,
+      "total": 434556841
+    },
+    "gpt-6-astra": {
+      "read": 565482624,
+      "fresh": 23778535,
+      "out": 1787760,
+      "reasoningSubset": 611813,
+      "events": 3553,
+      "input": 589261159,
+      "total": 591048919
+    },
+    "2026-10": {
+      "read": 1907200,
+      "fresh": 631761,
+      "out": 7244,
+      "reasoningSubset": 1515,
+      "events": 20,
+      "input": 2538961,
+      "total": 2546205
+    },
+    "2026-11": {
+      "read": 309421312,
+      "fresh": 7462432,
+      "out": 877832,
+      "reasoningSubset": 269545,
+      "events": 1714,
+      "input": 316883744,
+      "total": 317761576
+    },
+    "gpt-6.2-sol": {
+      "read": 122109440,
+      "fresh": 2872757,
+      "out": 206252,
+      "reasoningSubset": 89006,
+      "events": 481,
+      "input": 124982197,
+      "total": 125188449
+    },
+    "excluded": {
+      "read": 3949952,
+      "fresh": 43757,
+      "out": 3830,
+      "reasoningSubset": 1685,
+      "events": 13,
+      "input": 3993709,
+      "total": 3997539
+    },
+    "2026-12": {
+      "read": 905187667,
+      "fresh": 17776411,
+      "out": 1460543,
+      "reasoningSubset": 335753,
+      "events": 5591,
+      "input": 922964078,
+      "total": 924424621
+    },
+    "gpt-6.3-astra": {
+      "read": 861888979,
+      "fresh": 16481553,
+      "out": 1389843,
+      "reasoningSubset": 302942,
+      "events": 5425,
+      "input": 878370532,
+      "total": 879760375
+    }
+  },
+  "codexActivity": {
+    "n": 1254,
+    "days": 68,
+    "status": {
+      "completed": 1232,
+      "interrupted": 15,
+      "failed": 7
+    },
+    "median_s": 108.128,
+    "sum_hours": 137.348,
+    "capped_hours_by_gap_seconds": {
+      "60": 90.743,
+      "120": 101.692,
+      "300": 108.081,
+      "600": 109.62
+    },
+    "turnsOverHour": 9,
+    "items": {
+      "userMessage": 1428,
+      "uw": 71775,
+      "final_answer": 1267,
+      "final_answerwords": 276651,
+      "commentary": 3156,
+      "commentarywords": 126428,
+      "commandExecution": 11360,
+      "contextCompaction": 221,
+      "webSearch": 398,
+      "fileChange": 1695,
+      "imageGeneration": 87,
+      "imageView": 753
+    }
+  },
+  "codexMonthsByTurnStart": {
+    "2026-08": {
+      "turns": 444,
+      "elapsedMs": 159960146
+    },
+    "2026-09": {
+      "turns": 202,
+      "elapsedMs": 85268952
+    },
+    "2026-10": {
+      "turns": 5,
+      "elapsedMs": 53229376
+    },
+    "2026-11": {
+      "turns": 126,
+      "elapsedMs": 128168159
+    },
+    "2026-12": {
+      "turns": 477,
+      "elapsedMs": 67826948
+    }
+  },
+  "chatgpt": {
+    "project": "Homo Noxious - PASSES",
+    "count": 178,
+    "byCreationMonth": {
+      "2025-01": 1,
+      "2025-02": 1,
+      "2026-05": 2,
+      "2026-06": 5,
+      "2026-07": 49,
+      "2026-08": 50,
+      "2026-09": 7,
+      "2026-10": 2,
+      "2026-11": 12,
+      "2026-12": 49
+    },
+    "numberedTitleCount": 101,
+    "firstThree": [
+      {
+        "title": "Human Prosperity vs Entrapment",
+        "createdUTC": "2025-01-29T01:56:25.276Z",
+        "turns": 177,
+        "counts": {
+          "user_messages": 177,
+          "user_words": 13968,
+          "user_chars": 77251,
+          "user_capped": 0,
+          "assistant_messages": 183,
+          "assistant_words": 95447,
+          "assistant_chars": 605943,
+          "assistant_capped": 0
+        }
+      },
+      {
+        "title": "Referencing Past Conversations",
+        "createdUTC": "2025-02-01T14:08:59.645Z",
+        "turns": 175,
+        "counts": {
+          "user_messages": 175,
+          "user_words": 32367,
+          "user_chars": 188023,
+          "user_capped": 1,
+          "assistant_messages": 191,
+          "assistant_words": 130379,
+          "assistant_chars": 815136,
+          "assistant_capped": 14
+        }
+      },
+      {
+        "title": "Homo Noxis Chapter Drafting",
+        "createdUTC": "2026-05-01T16:36:08.708Z",
+        "turns": 408,
+        "counts": {
+          "user_messages": 408,
+          "user_words": 72422,
+          "user_chars": 428856,
+          "user_capped": 8,
+          "assistant_messages": 359,
+          "assistant_words": 317168,
+          "assistant_chars": 1933103,
+          "assistant_capped": 39
+        }
+      }
+    ],
+    "dayEvidence": [
+      "2025-01-29",
+      "2025-01-30",
+      "2025-01-31",
+      "2025-02-01",
+      "2025-02-02",
+      "2025-02-03",
+      "2025-02-04",
+      "2025-02-13",
+      "2025-06-18",
+      "2025-07-01",
+      "2025-07-09",
+      "2026-05-01",
+      "2026-05-02",
+      "2026-05-03",
+      "2026-05-04",
+      "2026-05-05",
+      "2026-05-08",
+      "2026-06-09",
+      "2026-06-10",
+      "2026-06-11",
+      "2026-06-12",
+      "2026-06-15"
+    ]
+  },
+  "git": {
+    "HEAD": "a7a1261",
+    "commits": 441,
+    "days": 71,
+    "datesByMonth": {
+      "2026-12": 11,
+      "2026-11": 12,
+      "2026-10": 2,
+      "2026-09": 8,
+      "2026-08": 87,
+      "2026-07": 285,
+      "2026-06": 36
+    },
+    "first": "2026-06-15",
+    "last": "2026-12-28",
+    "touches": 398,
+    "fileVersions": 1746,
+    "added": 58253,
+    "removed": 48771
+  },
+  "archive": {
+    "chapters": [
+      {
+        "n": 1,
+        "title": "Ascension",
+        "approxWords": 5620,
+        "patches": 16,
+        "interviews": 7
+      },
+      {
+        "n": 2,
+        "title": "Mirror",
+        "approxWords": 4116,
+        "patches": 13,
+        "interviews": 6
+      },
+      {
+        "n": 3,
+        "title": "Oasis",
+        "approxWords": 5741,
+        "patches": 19,
+        "interviews": 5
+      },
+      {
+        "n": 4,
+        "title": "Mountain",
+        "approxWords": 5183,
+        "patches": 21,
+        "interviews": 6
+      },
+      {
+        "n": 5,
+        "title": "Shadow",
+        "approxWords": 4823,
+        "patches": 20,
+        "interviews": 4
+      },
+      {
+        "n": 6,
+        "title": "Festival",
+        "approxWords": 7553,
+        "patches": 25,
+        "interviews": 3
+      },
+      {
+        "n": 7,
+        "title": "Chain",
+        "approxWords": 4737,
+        "patches": 20,
+        "interviews": 4
+      },
+      {
+        "n": 8,
+        "title": "Light",
+        "approxWords": 3535,
+        "patches": 11,
+        "interviews": 3
+      },
+      {
+        "n": 9,
+        "title": "Heaven",
+        "approxWords": 5188,
+        "patches": 17,
+        "interviews": 1
+      },
+      {
+        "n": 10,
+        "title": "Threshold",
+        "approxWords": 7054,
+        "patches": 21,
+        "interviews": 4
+      },
+      {
+        "n": 11,
+        "title": "Reggane",
+        "approxWords": 5448,
+        "patches": 22,
+        "interviews": 4
+      },
+      {
+        "n": 12,
+        "title": "Confession",
+        "approxWords": 3415,
+        "patches": 16,
+        "interviews": 2
+      },
+      {
+        "n": 13,
+        "title": "Infiltration",
+        "approxWords": 4976,
+        "patches": 27,
+        "interviews": 5
+      },
+      {
+        "n": 14,
+        "title": "Trial",
+        "approxWords": 7085,
+        "patches": 41,
+        "interviews": 4
+      },
+      {
+        "n": 15,
+        "title": "Knocks",
+        "approxWords": 2013,
+        "patches": 16,
+        "interviews": 1
+      },
+      {
+        "n": 16,
+        "title": "Horizon",
+        "approxWords": 4284,
+        "patches": 34,
+        "interviews": 3
+      },
+      {
+        "n": 17,
+        "title": "Mock",
+        "approxWords": 2831,
+        "patches": 23,
+        "interviews": 1
+      },
+      {
+        "n": 18,
+        "title": "Return",
+        "approxWords": 6475,
+        "patches": 22,
+        "interviews": 1
+      },
+      {
+        "n": 19,
+        "title": "Seal",
+        "approxWords": 6844,
+        "patches": 35,
+        "interviews": 2
+      },
+      {
+        "n": 20,
+        "title": "Beast",
+        "approxWords": 9444,
+        "patches": 35,
+        "interviews": 2
+      },
+      {
+        "n": 21,
+        "title": "Vigil",
+        "approxWords": 6710,
+        "patches": 39,
+        "interviews": 1
+      },
+      {
+        "n": 22,
+        "title": "Clock",
+        "approxWords": 5168,
+        "patches": 19,
+        "interviews": 0
+      },
+      {
+        "n": 23,
+        "title": "Ravar",
+        "approxWords": 4368,
+        "patches": 4,
+        "interviews": 0
+      },
+      {
+        "n": 24,
+        "title": "Whole",
+        "approxWords": 7018,
+        "patches": 54,
+        "interviews": 0
+      }
+    ],
+    "chapterWords": 129629,
+    "loosePapers": 8,
+    "rooms": 69,
+    "imagesUsed": 21,
+    "studies": 68,
+    "passes": {
+      "100": 13,
+      "101": 13
+    },
+    "differentPDFs": 26,
+    "diffs": 792,
+    "byChapterPatches": 570,
+    "folders": 219,
+    "oneChapterFolders": 141,
+    "kingJames": [
+      {
+        "n": 16,
+        "baseline": 4915,
+        "drafts": 4,
+        "draftWords": 18468,
+        "assembly": 4864,
+        "lines": 122,
+        "presentBefore": 5,
+        "matchedNew": 63,
+        "preserved": 7,
+        "matchedStillThere": 1
+      },
+      {
+        "n": 17,
+        "baseline": 4480,
+        "drafts": 4,
+        "draftWords": 16441,
+        "assembly": 4451,
+        "lines": 102,
+        "presentBefore": 6,
+        "matchedNew": 37,
+        "preserved": 5,
+        "matchedStillThere": 2
+      },
+      {
+        "n": 18,
+        "baseline": 7478,
+        "drafts": 4,
+        "draftWords": 30355,
+        "assembly": 8098,
+        "lines": 172,
+        "presentBefore": 30,
+        "matchedNew": 74,
+        "preserved": 51,
+        "matchedStillThere": 25
+      }
+    ]
+  },
+  "auditNotes": {
+    "scope": "Snapshot 28 Dec 2026. Metadata and aggregate counts only. Not a full provider billing export. No personal, device or agent identifiers in this file.",
+    "turnScope": "Codex main project thread through 19:42:03 UTC exclusive; excludes two identified game inquiries. Other conversations, subagents and fork counters omitted. Some incidental correspondence can remain. Session time includes waiting.",
+    "codex": "Each change in the cumulative counter checked against last usage; 4 decreases treated as new series, 772 unchanged readings skipped. Main plus excluded equals the raw pre-audit thread. Models from turn context; event month = UTC timestamp. Front-of-thread cut is the first stored reading.",
+    "provider": "Claude: result.modelUsage from 143 sessions with one of three exact project names. Alternative primary = result.usage; never add the two. Cost is metadata not payments. Failure records are included if they consumed usage.",
+    "units": "Codex input already includes cached reads. For Claude, fresh = input + cache creation. Model and month tables are alternative views, not additional charges. Chat transcript counts split on whitespace and include pasted material/markup. Early chats capped at 20,000 characters per message; capped counts documented.",
+    "archive": "Approximate chapter word counts: selected TeX commands, graphics, comments, headers and speaker tags removed, Unicode word runs allowing internal hyphens/apostrophes. Excludes front matter and loose papers. Chapter patches count matching nonempty review files under tmp/reviews, not decisions or novel edits.",
+    "kingJames": "Source units split at whitespace across .tex files. Lines trimmed, at least 80 chars, not starting with percent or backslash. Match anywhere in corresponding chapter; exact text and markup. matchedNew excludes baseline; matchedStillThere is its subset. Not an authorship estimate."
+  },
+  "projectContext": {
+    "mainThreadChildrenBeforeCut": 462,
+    "claudeSessions": 143,
+    "claudeGroupSessions": {
+      "Work": 1,
+      "chapter": 44,
+      "rewrite": 98
+    },
+    "claudePerModelVsUsageDifferentRows": 101,
+    "firstPdfPages": 67,
+    "latePdfPages": 395,
+    "oldPdf": "OASIS - The Veil of Light.pdf (29 January 2025)",
+    "latePdf": "untitled-8.pdf (28 December 2026, 17:26 UTC)",
+    "history": "Git HEAD a7a1261; counts of working text include uncommitted changes."
+  },
+  "notes": "The activity figures are for work records, not time spent writing by the human author. The project and activity tables overlap. Figures in the report are rounded from this file."
+}
