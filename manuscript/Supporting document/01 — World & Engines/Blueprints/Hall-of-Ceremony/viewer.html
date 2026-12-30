@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hall of Ceremony · Homo Noxius</title>
+<style>
+*{box-sizing:border-box}
+:root{font:15px/1.42 "Segoe UI",system-ui,sans-serif;color:#282c2c;background:#f7f5ed;--ink:#243432;--accent:#903e21;--line:#d4d0c6}
+body{margin:0;display:grid;height:100vh;height:100dvh;grid-template-columns:302px 1fr;overflow:hidden}
+aside{padding:28px 24px 22px;overflow:auto;display:flex;flex-direction:column;gap:20px;border-right:1px solid var(--line)}
+small,h2,#badge,.idx,.tag{font:600 11px/1.4 "Segoe UI",system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+h1{font:normal 35px/1.04 Georgia,serif;letter-spacing:-.04em;margin:9px 0 0}
+h2,small{color:var(--accent);margin:0 0 8px}
+nav{display:grid;gap:2px}button{font:inherit;background:transparent;color:inherit;text-align:left;border:0;padding:7px 10px;cursor:pointer;border-radius:3px}
+button:hover{background:#e7e2d5}button[aria-pressed=true]{background:var(--ink);color:white}
+.idx{display:inline-block;min-width:30px;color:#917a60}button[aria-pressed=true] .idx{color:#d7c6a1}
+label{display:block;cursor:pointer;margin:7px 0;font-size:14px}
+input{vertical-align:-2px;accent-color:var(--accent);margin:0 8px 0 0;width:15px;height:15px}
+section{border-top:1px solid var(--line);padding-top:15px}
+footer{margin-top:auto;font-size:12px;color:#736b60}
+main{position:relative;min-width:0;min-height:0;background:radial-gradient(ellipse at 49% 39%,#faf9f5,#e1ddd2);isolation:isolate}
+canvas{height:100%;width:100%;display:block;cursor:grab;touch-action:none}
+canvas:active{cursor:grabbing}
+#badge{position:absolute;top:21px;left:20px;pointer-events:none;background:#faf9f1ec;padding:7px 10px;border-radius:3px}
+#tools{position:absolute;top:19px;right:20px;display:flex;background:#faf9f1f5;border-radius:4px;box-shadow:0 1px 3px #2222}
+#tools button{font-size:14px;min-width:36px;text-align:center}
+#legend{position:absolute;bottom:12px;left:3%;width:94%;margin:auto;text-align:center;pointer-events:none}
+#tip{display:inline-block;padding:9px 15px;border-radius:3px;max-width:590px;background:#242e2cf2;color:#fcfbf0;font-size:14px}
+.tag{position:absolute;transform:translate(-50%,-50%);color:#fff;border-radius:2px;background:#282e2fe8;padding:4px 8px;pointer-events:none;white-space:nowrap}
+#message{position:absolute;inset:40% 5% auto;background:white;padding:20px}
+@media(min-width:801px) and (max-height:820px){aside{padding:19px 24px;gap:13px}nav button{padding:5px 10px}footer{font-size:11px}}
+@media(max-width:800px){
+ body{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+ aside{display:grid;grid-template-columns:minmax(0,1fr);padding:12px 14px;gap:8px;border-bottom:1px solid var(--line)}
+ aside small,aside h2,footer{display:none}h1{margin:0;font-size:25px}
+ nav{display:flex;overflow:auto;white-space:nowrap}nav button{font-size:14px} .idx{display:none}
+ section{padding:0;border:0;display:flex;flex-wrap:wrap;gap:6px 14px}label{margin:0;font-size:12px}
+ #badge{top:8px;left:8px;font-size:9px}#tools{top:8px;right:8px}
+ #tools button{font-size:13px;min-width:28px;padding:5px 7px}
+ #legend{bottom:8px}#tip{font-size:12px;padding:7px 10px}.tag{font-size:9px}
+}
+</style>
+<aside>
+<header><small>Homo Noxius &nbsp; / &nbsp; Ascension</small><h1>Hall of Ceremony</h1></header>
+<div><h2>Viewpoints</h2><nav id="nav"></nav></div>
+<section><h2>Study layers</h2>
+<label><input type="checkbox" id="names">Pillar names</label>
+<label><input type="checkbox" id="crowd">5,000 scale figures</label>
+<label><input type="checkbox" id="stone">Kailan’s stone</label>
+<label><input type="checkbox" id="shell">Outer wall</label>
+</section>
+<footer>Drag to orbit · right-drag to pan<br>Scroll or pinch to zoom · R to reset<br><br>01 &nbsp; / &nbsp; Structural study &nbsp;·&nbsp; Metres<br>Carving and clothing not yet modelled.</footer>
+</aside>
+<main>
+<canvas id="model" aria-label="Interactive 3D study of the Hall of Ceremony"></canvas>
+<div id="badge"></div>
+<div id="tools"><button id="out" title="Zoom out">−</button><button id="in" title="Zoom in">+</button><button id="reset">Reset</button></div>
+<div id="legend"><span id="tip"></span></div>
+<div id="message" hidden></div>
+</main>
+<script>
+"use strict";
+const $=k=>document.getElementById(k);
+function error(e){$('message').hidden=false;$('message').textContent=String(e)}
+window.addEventListener('error',e=>error(e.message));
+const info=__HALL__;
+const bytes=Uint8Array.from(atob('__DATA__'),x=>x.charCodeAt(0)).buffer;
+const n=new DataView(bytes).getUint32(12,true);
+const file=JSON.parse(new TextDecoder().decode(new Uint8Array(bytes,20,n)));
+function read(i){
+  const a=file.accessors[i], b=file.bufferViews[a.bufferView];
+  return a.type==='VEC3' ? new Float32Array(bytes,n+28+b.byteOffset,3*a.count)
+                        : new Uint32Array(bytes,n+28+b.byteOffset,a.count);
+}
+const canvas=$('model'),g=canvas.getContext('webgl2',{antialias:true,alpha:true});
+if(!g) throw Error("This view requires WebGL 2. Open the GLB in a 3D editor if acceleration is unavailable.");
+const program=g.createProgram();
+function shader(type,code){
+  const s=g.createShader(type);
+  g.shaderSource(s,code);g.compileShader(s);
+  if(!g.getShaderParameter(s,g.COMPILE_STATUS))throw Error(g.getShaderInfoLog(s));
+  g.attachShader(program,s);
+}
+shader(g.VERTEX_SHADER,`#version 300 es
+layout(location=0) in vec3 a;
+layout(location=1) in vec3 normal;
+layout(location=2) in vec3 offset;
+uniform mat4 VP;
+out vec3 N,P;
+void main(){
+ P=a+offset;N=normal;
+ gl_Position=VP*vec4(P,1.);
+}`);
+shader(g.FRAGMENT_SHADER,`#version 300 es
+precision highp float;
+in vec3 N,P;
+uniform vec3 tint,eye;
+uniform int cut,below;
+out vec4 frag;
+void main(){
+ if(cut==1 && (P.x>0. || P.z>0.))discard;
+ if(cut==2 && P.x>0.)discard;
+ vec3 v=normalize(eye-P);
+ vec3 norm=normalize(N);
+ if(dot(norm,v)<0.)norm=-norm;
+ float sun=max(0.,dot(norm,normalize(vec3(-.55,.80,.40))));
+ float fill=max(0.,dot(norm,normalize(vec3(.9,.32,-.2))));
+ float light=.23+.59*sun+.16*fill+.15*max(0.,norm.y)+.12*dot(v,norm);
+ // Depth cue for the stairs, not an extra surface inside the portal.
+ if(cut==0 && below==1)
+   light *= mix(.11,1.,smoothstep(-1.,1.28,P.y));
+ frag=vec4(pow(tint*light,vec3(.454545)),1.);
+}`);
+g.linkProgram(program);
+if(!g.getProgramParameter(program,g.LINK_STATUS))throw Error(g.getProgramInfoLog(program));
+g.useProgram(program);g.enable(g.DEPTH_TEST);
+const U=k=>g.getUniformLocation(program,k),items=[];
+function add(meta,points,normals,idx,tint,offsets){
+  const vao=g.createVertexArray();g.bindVertexArray(vao);
+  function attribute(loc,data){
+    g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());
+    g.bufferData(g.ARRAY_BUFFER,data,g.STATIC_DRAW);
+    g.enableVertexAttribArray(loc);g.vertexAttribPointer(loc,3,g.FLOAT,false,0,0);
+  }
+  attribute(0,points);attribute(1,normals);
+  if(offsets){attribute(2,offsets);g.vertexAttribDivisor(2,1)}
+  g.bindBuffer(g.ELEMENT_ARRAY_BUFFER,g.createBuffer());
+  g.bufferData(g.ELEMENT_ARRAY_BUFFER,idx,g.STATIC_DRAW);
+  items.push({...meta,vao,tint,count:idx.length,instances:offsets?offsets.length/3:1});
+}
+for(const node of file.nodes){
+  if(node.mesh===undefined)continue;
+  const pr=file.meshes[node.mesh].primitives[0];
+  const mat=file.materials[pr.material].pbrMetallicRoughness;
+  add(node.extras,read(pr.attributes.POSITION),read(pr.attributes.NORMAL),read(pr.indices),mat.baseColorFactor.slice(0,3));
+}
+// Removable, instanced scale gauges. These are not characters or costumes.
+const pos=[],norm=[],ix=[];
+for(const [h0,r0,h1,r1] of [[.02,.19,1.30,.215],[1.30,.215,1.44,.07],[1.44,.07,1.53,.118],[1.53,.118,1.67,.092],[1.67,.092,1.70,0]]){
+  for(let i=0;i<8;i++){
+    const a=Math.PI*i/4,b=a+Math.PI/4,j=pos.length/3;
+    for(const [h,r,t] of [[h0,r0,a],[h0,r0,b],[h1,r1,b],[h1,r1,a]]){
+      pos.push(r*Math.cos(t),h,r*Math.sin(t));
+      norm.push(Math.cos(t),(r0-r1)/(h1-h0),Math.sin(t));
+    }
+    ix.push(j,j+1,j+2,j,j+2,j+3);
+  }
+}
+add({group:"crowd"},new Float32Array(pos),new Float32Array(norm),new Uint32Array(ix),
+    [.055,.105,.102],new Float32Array(info.placesXYZ.flat()));
+const plus=(a,b)=>a.map((v,i)=>v+b[i]), mul=(a,f)=>a.map(v=>v*f),
+      sub=(a,b)=>plus(a,mul(b,-1)),dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0),
+      cross=(a,b)=>a.map((v,i)=>a[(i+1)%3]*b[(i+2)%3]-a[(i+2)%3]*b[(i+1)%3]),
+      unit=a=>mul(a,1/Math.hypot(...a)),clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+const tags=info.houses.map(name=>{
+  const t=document.createElement("span");t.textContent=name;t.className="tag";canvas.parentElement.append(t);return t;
+});
+let cur,aim,phi,beta,len,zoom,right,up,frame=0;
+function draw(){
+  frame=0;
+  const w=canvas.clientWidth,h=canvas.clientHeight,ratio=w/h;
+  if(!w||!h)return;
+  const dpi=Math.min(2,devicePixelRatio);
+  if(canvas.width!==Math.round(w*dpi)||canvas.height!==Math.round(h*dpi)){
+    canvas.width=Math.round(w*dpi);canvas.height=Math.round(h*dpi);
+  }
+  g.viewport(0,0,canvas.width,canvas.height);
+  g.clear(g.COLOR_BUFFER_BIT|g.DEPTH_BUFFER_BIT);
+  const back=[Math.sin(phi)*Math.cos(beta),Math.sin(beta),Math.cos(phi)*Math.cos(beta)];
+  right=[Math.cos(phi),0,-Math.sin(phi)];up=cross(back,right);
+  const eye=plus(aim,mul(back,len));
+  const row=(a,k)=>[...mul(a,k),-dot(a,eye)*k];
+  const near=.024,far=550,ortho=!!cur.span;
+  const scale=ortho ? 2/cur.span*Math.min(1,ratio*({height:1.9,model:.9,plan:.94}[cur.key]||1))
+                   : 1/Math.tan(cur.fov*Math.PI/360)*Math.min(1,ratio/.85);
+  const rz=row(back,ortho?-2/(far-near):-(far+near)/(far-near));
+  rz[3]-=ortho?(far+near)/(far-near):2*far*near/(far-near);
+  const vp=[row(right,scale*zoom/ratio),row(up,scale*zoom),rz,ortho?[0,0,0,1]:row(back,-1)];
+  g.uniformMatrix4fv(U("VP"),false,new Float32Array(vp[0].flatMap((_,i)=>vp.map(r=>r[i]))));
+  g.uniform3fv(U("eye"),eye);g.uniform1i(U("cut"),cur.key==="cut"?1:cur.key==="height"?2:0);
+  for(const item of items){
+    const k=item.group;
+    if(cur.key==="cut"&&item.office&&item.office!=="Light")continue;
+    if(k==="shell"||k==="gates"){if(!$("shell").checked)continue}
+    else if(k==="crowd"){if(!$('crowd').checked)continue}
+    else if(k==="mark"){if(!$('stone').checked)continue}
+    else if(cur.hide.includes(k))continue;
+    g.uniform1i(U("below"),+(k==="stairs"||k==="passages"));
+    g.bindVertexArray(item.vao);g.uniform3fv(U("tint"),item.tint);
+    g.drawElementsInstanced(g.TRIANGLES,item.count,g.UNSIGNED_INT,0,item.instances);
+  }
+  tags.forEach((t,i)=>{
+    const a=i*2*Math.PI/5;
+    const [x,y,z,d]=vp.map(r=>dot(r,[info.pillarRadius*Math.sin(a),cur.key==="plan"?4.5:10,-info.pillarRadius*Math.cos(a),1]));
+    t.hidden=!$("names").checked||d<=0||z/d< -1||z/d>1||Math.abs(x/d)>.88||Math.abs(y/d)>.92||(cur.key==="cut"&&i!==0);
+    t.style.left=((1+x/d)*50)+"%";t.style.top=((1-y/d)*50)+"%";
+  });
+}
+function update(){if(!frame)frame=requestAnimationFrame(draw)}
+function select(v){
+  cur=v;aim=v.target.slice();const delta=sub(v.eye,aim);
+  len=Math.hypot(...delta);phi=Math.atan2(delta[0],delta[2]);beta=Math.asin(delta[1]/len);zoom=1;
+  $("tip").textContent=v.tip;
+  $("badge").textContent=v.span?"Orthographic":"Perspective";
+  $("names").checked=["model","plan"].includes(v.key);
+  $("shell").checked=!v.hide.includes("shell");
+  $("stone").checked=["north","left","plan"].includes(v.key);
+  $("crowd").checked=false;
+  for(const b of $("nav").children)b.setAttribute("aria-pressed",b.id===v.key);
+  update();
+}
+info.views.forEach((v,i)=>{
+  const b=document.createElement("button");b.id=v.key;
+  b.innerHTML='<span class="idx">'+String(i+1).padStart(2,'0')+'</span>'+v.label;
+  b.onclick=()=>select(v);$("nav").append(b);
+});
+document.querySelectorAll("input").forEach(e=>e.onchange=update);
+const magnify=r=>{zoom=clamp(zoom*r,.35,18);update()};
+$("in").onclick=()=>magnify(1.25);$("out").onclick=()=>magnify(.8);
+$("reset").onclick=()=>select(cur);
+window.addEventListener("keydown",e=>{if(e.key==="r"||e.key==="R")select(cur)});
+const pointers=new Map();
+canvas.oncontextmenu=e=>e.preventDefault();
+canvas.onpointerdown=e=>{
+  canvas.setPointerCapture(e.pointerId);pointers.set(e.pointerId,[e.clientX,e.clientY]);
+};
+canvas.onpointercancel=canvas.onpointerup=e=>pointers.delete(e.pointerId);
+canvas.onpointermove=e=>{
+  const id=e.pointerId,prev=pointers.get(id);if(!prev)return;
+  const p=[e.clientX,e.clientY];pointers.set(id,p);
+  if(pointers.size===2){
+    const q=[...pointers].find(([key])=>key!==id)[1];
+    magnify(Math.hypot(...sub(p,q))/Math.max(1,Math.hypot(...sub(prev,q))));return;
+  }
+  const [dx,dy]=sub(p,prev);
+  if(e.buttons===2||e.shiftKey){
+    const s=(cur.span||len)/canvas.clientHeight/zoom;
+    aim=plus(aim,plus(mul(right,-dx*s),mul(up,dy*s)));
+  }else{
+    phi-=dx*.005;beta=clamp(beta+dy*.005,-Math.PI/2,Math.PI/2);
+  }
+  update();
+};
+canvas.addEventListener('wheel',e=>{e.preventDefault();magnify(Math.exp(-e.deltaY*.001))},{passive:false});
+new ResizeObserver(update).observe(canvas);
+select(info.views[0]);
+</script>
+</html>

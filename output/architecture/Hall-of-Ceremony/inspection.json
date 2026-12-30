@@ -1,0 +1,248 @@
+{
+  "samples": 17,
+  "obstructedBy": "Light · pillar",
+  "walk": 3.9,
+  "before": [
+    0.0,
+    12.879999999999999,
+    -29.45
+  ],
+  "after": [
+    3.8886108542576414,
+    12.879999999999999,
+    -29.192142874824206
+  ],
+  "target": [
+    0.0,
+    0.004,
+    -11.2
+  ],
+  "clearSamples": 17,
+  "stairs": 5,
+  "treadsChecked": 160,
+  "clearance": 0.35,
+  "crossing": 125.0,
+  "swing": 5.45,
+  "crownBore": 36.0,
+  "freeRadius": 8.9,
+  "pillarRadius": 20.0,
+  "triangles": 35438,
+  "pieces": 59,
+  "places": 5000,
+  "byLevel": {
+    "0.0": 116,
+    "0.16": 78,
+    "0.32": 82,
+    "0.48": 89,
+    "0.64": 95,
+    "0.8": 104,
+    "0.96": 110,
+    "1.12": 115,
+    "1.28": 2734,
+    "6.28": 754,
+    "11.28": 723
+  },
+  "houses": [
+    "Light",
+    "Justice",
+    "Shield",
+    "Faith",
+    "Balance"
+  ],
+  "views": [
+    {
+      "key": "model",
+      "label": "Assembly",
+      "eye": [
+        12.0,
+        61.0,
+        70.0
+      ],
+      "target": [
+        0.0,
+        8.0,
+        0.0
+      ],
+      "tip": "One crown bears on five capitals. Drag to orbit the assembly.",
+      "hide": [
+        "shell",
+        "gates"
+      ],
+      "fov": 56,
+      "span": 70
+    },
+    {
+      "key": "plan",
+      "label": "Plan",
+      "eye": [
+        0.0,
+        89.0,
+        0.0
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tip": "North at the top. All five bases share a radius. The outer floor is level.",
+      "hide": [
+        "shell",
+        "wire",
+        "ring",
+        "shafts",
+        "passages",
+        "stairs"
+      ],
+      "fov": 56,
+      "span": 76
+    },
+    {
+      "key": "hall",
+      "label": "Upper gallery",
+      "eye": [
+        0.0,
+        12.879999999999999,
+        29.48
+      ],
+      "target": [
+        0.0,
+        10.8,
+        0.0
+      ],
+      "tip": "Across the Hall from the south rail. Look between Faith and Shield towards Light.",
+      "hide": [],
+      "fov": 80,
+      "span": null
+    },
+    {
+      "key": "north",
+      "label": "Northern rail",
+      "eye": [
+        0.0,
+        12.879999999999999,
+        -29.45
+      ],
+      "target": [
+        0.0,
+        0.004,
+        -11.2
+      ],
+      "tip": "The pillar of Light hides the stone. Select “A little left” to walk along the rail.",
+      "hide": [],
+      "fov": 37,
+      "span": null
+    },
+    {
+      "key": "left",
+      "label": "A little left",
+      "eye": [
+        3.8886108542576414,
+        12.879999999999999,
+        -29.192142874824206
+      ],
+      "target": [
+        0.0,
+        0.004,
+        -11.2
+      ],
+      "tip": "Same stone, 3.9 m east along the rail. The brass survey dot marks his place.",
+      "hide": [],
+      "fov": 37,
+      "span": null
+    },
+    {
+      "key": "rear",
+      "label": "Behind Light",
+      "eye": [
+        0.15,
+        2.96,
+        -23.65
+      ],
+      "target": [
+        0.0,
+        1.08,
+        -20.0
+      ],
+      "tip": "From the outer pavement, the low arch leads back under Light, towards the centre.",
+      "hide": [],
+      "fov": 98,
+      "span": null
+    },
+    {
+      "key": "cut",
+      "label": "Light · section",
+      "eye": [
+        40.0,
+        10.0,
+        -9.0
+      ],
+      "target": [
+        0.0,
+        1.0,
+        -16.0
+      ],
+      "tip": "Long section facing west. The public treads rise right; the private flight descends left.",
+      "hide": [
+        "shell",
+        "wire",
+        "gates"
+      ],
+      "fov": 56,
+      "span": 17
+    },
+    {
+      "key": "disk",
+      "label": "Pendulum",
+      "eye": [
+        3.0,
+        0.2,
+        -6.0
+      ],
+      "target": [
+        0.0,
+        1.23,
+        0.0
+      ],
+      "tip": "The disk is at mid-crossing, edge travelling east–west. Its rim clears the floor.",
+      "hide": [],
+      "fov": 34,
+      "span": null
+    },
+    {
+      "key": "up",
+      "label": "The crown",
+      "eye": [
+        0.0,
+        1.2,
+        -10.0
+      ],
+      "target": [
+        0.0,
+        25.0,
+        0.0
+      ],
+      "tip": "Looking up from the lower ranks. The wire passes through the open crown.",
+      "hide": [],
+      "fov": 99,
+      "span": null
+    },
+    {
+      "key": "height",
+      "label": "Full height",
+      "eye": [
+        95.0,
+        60.0,
+        0.0
+      ],
+      "target": [
+        0.0,
+        60.0,
+        0.0
+      ],
+      "tip": "The upper fixing is 125 m above the disk centre. The throat is shown without lamp smoke.",
+      "hide": [],
+      "fov": 56,
+      "span": 170
+    }
+  ]
+}
