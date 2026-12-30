@@ -1,0 +1,43 @@
+% !TeX program = xelatex
+% On Overleaf, select XeLaTeX as the compiler.
+% Unmodified fonts by Étienne Lamy (2026), CC BY-SA 4.0.
+% https://github.com/Etienne-Lamy/RomainDuRoi
+% See fonts/NOTICE.md and fonts/LICENSE for redistribution terms.
+\documentclass[12pt,a4paper]{article}
+\usepackage{fontspec}
+
+% Copy this block and the fontspec line into your own preamble.
+\setmainfont{RDRLamy}[
+  Path=fonts/otf/,
+  Extension=.otf,
+  UprightFont=*-Regular,
+  ItalicFont=*-Italic,
+  BoldFont=*-Bold,
+  BoldItalicFont=*-BoldItalic
+]
+
+\begin{document}
+\thispagestyle{empty}
+\begin{center}
+  \vspace*{0.13\textheight}
+  {\fontsize{38}{46}\selectfont Le Romain du Roi\par}
+  \medskip
+  {\large\textit{Reconstitution par Étienne Lamy, 2026}\par}
+  \bigskip
+  \rule{30mm}{0.4pt}\par
+  \bigskip
+  {\large
+    À la règle et au compas, le graveur trace une lettre.\par
+    \medskip
+    \textit{À la règle et au compas, le graveur trace une lettre.}\par
+    \medskip
+    \textbf{À la règle et au compas, le graveur trace une lettre.}\par
+    \medskip
+    \textbf{\textit{À la règle et au compas, le graveur trace une lettre.}}\par
+  }
+  \vspace{2em}
+  ABCDEFGHIJKLMNOPQRSTUVWXYZ\par
+  abcdefghijklmnopqrstuvwxyz\par
+  0123456789
+\end{center}
+\end{document}
