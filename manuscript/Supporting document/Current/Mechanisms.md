@@ -32,7 +32,7 @@ The three-person Faith reconstruction and its single vote are specified in Story
 
 ## Signals
 
-- In Knocks, three stations shared with the older archive establish a provisional result: the live strokes are one to two orders smaller in amplitude, higher in frequency, missing the deep slow return, and solved at surface elevation. Urs names seismic sounding as a hypothesis, not a completed attribution.
+- In Knocks, Elise confirms the difference Paul noticed in the tail of an individual stroke. It is too early to judge whether the broad return will follow the sequence. Three stations show smaller peaks (one to two orders of magnitude), higher frequencies and a moving source near the surface. Urs names seismic sounding as a hypothesis, not a completed attribution.
 - The nine stations use names from the Egyptian Ennead. Atum stops transmitting as the moving source reaches its sector. Silence proves loss of transmission, not its cause.
 - Mock alone supplies the full-array confirmation: nine stations over two arrays, Atum's buffered last packet, an independent second reader, the eastward walk and the later visual evidence. Knocks may raise a connection to Montel and Horizon, but does not establish the operator, state or purpose.
 - The counterfeit cadence/packet transition into Return remains reserved for the author. Neither the retired workbook's lava-wave model nor an old implementation checklist can decide that later programme.

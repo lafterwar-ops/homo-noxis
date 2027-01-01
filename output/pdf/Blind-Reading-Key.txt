@@ -1,0 +1,33 @@
+HOMO NOXIUS — BLIND READING
+Private edition key. Keep this file out of the evaluation chats.
+
+In chronological order:
+
+C   331 pages   3 September 2026   Pass 74 (best surviving match)
+    Git 0ad189ca2252f26d39e88485e87fc76ade08ec18
+    Archived output/chapter001-latexIntro.pdf. A fresh build from this
+    commit matched the archived text page for page. The original chat
+    upload could not be independently verified.
+
+A   328 pages   2 November 2026   Before Living Temple
+    Git 0339f861756803a9225598a5c5c27faec38ef4eb ("Before beauty").
+    Compiled from the historical master and all 24 historical chapters.
+    Only local file and font paths were redirected in the isolated build.
+
+D   385 pages   28 December 2026   Immediately before Five Seats
+    HN-Loose-Papers.pdf, the pre-reshuffle edition with the page breaks
+    between the individual Loose Papers, corresponding to Pass 100.
+
+B   393 pages   1 January 2027   Current at the time of the comparison
+    Homo-Noxius-After-Pass-102.pdf, including the three post-pass edits.
+    This includes uncommitted work and is not the Git HEAD version.
+
+All four have the same neutral PDF metadata and viewing margins. The
+original text, page order, title pages, pagination, artwork selection and
+endings are preserved. The illustrations are compressed for transfer.
+
+Test: use the identical prompt, model and reasoning setting in separate
+fresh chats, one manuscript per chat. Do not mention revisions or scores.
+For an optional control, repeat B in a fifth fresh chat and record both
+results before comparing editions. This checks how much one score can
+move without the underlying manuscript changing.

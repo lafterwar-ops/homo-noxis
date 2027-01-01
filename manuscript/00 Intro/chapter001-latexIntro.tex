@@ -17,12 +17,6 @@
     SmallCapsFeatures={LetterSpace=3},
     Ligatures=TeX
   ]
-  % Only the damaged lines in Ravar need the full 72-symbol alphabet.
-  \newfontfamily\RavarScarFont{EBGaramond-Regular.ttf}[Path={E:/Writting/EB_Garamond/static/}]
-  \AddToHook{env/founder/begin}{%
-    \patchcmd{\ravarscarline}{\scriptsize}{\scriptsize\RavarScarFont}{}%
-      {\PackageWarning{HomoNoxius}{Check the font for Ravar's damaged lines}}%
-  }
 \else
   \setmainfont{EBGaramond-Regular.ttf}[
     Path={E:/Writting/EB_Garamond/static/},

@@ -1,13 +1,13 @@
 % Back matter of the Outsider Copy. Only the collection opens on a fresh recto.
 % Add a paper with \loosepaper{Title}{Source}, followed by its text.
-\typesetchapter{Appendices}{Loose Papers}
+\typesetchapter{}{Loose Papers}\label{loose-papers}
 \begingroup
 \raggedbottom
 \newcounter{looseleaf}
 \newcommand{\loosepaper}[2]{%
   \ifnum\value{looseleaf}>0 \clearpage\fi
   \stepcounter{looseleaf}%
-  \noindent{\small\scshape\color{rulegold}Appendix \Roman{looseleaf}}\enspace
+  \noindent{\large\scshape\color{rulegold}\Roman{looseleaf}.}\enspace
   {\large\scshape #1}\par\nobreak
   \ifstrempty{#2}{}{\noindent{\small\itshape #2}\par\nobreak}%
   \vspace{0.5\baselineskip}\ignorespaces
